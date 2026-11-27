@@ -1,44 +1,22 @@
 {%- comment -%}
   Site-level comments include (overrides the theme's Disqus-only my-comments.html).
-  Supports site.comments.provider: disqus, utterances, giscus (commit 349880b).
-{%- endcomment -%}
-{% assign disqus = site.disqus | default:site.disqus_shortname %}
-{% assign provider = site.comments.provider %}
-{% if disqus %}
-    <div id="disqus_thread"></div>
-    <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript" rel="nofollow">comments powered by Disqus.</a></noscript>
-    <script>!function(w, d) {
-      if (d.getElementById("disqus_thread")) {
-        if (w.DISQUS) {
-          w.DISQUS.reset({
-            reload: true,
-            config() {
-              this.page.url = w.location.href;
-              this.page.title = d.title;
-            },
-          });
-        } else {
-          w.disqus_config = function disqusConfig() {
-            this.page.url = w.location.href;
-            this.page.title = d.title;
-          };
-          w.loadJSDeferred(d.getElementById("_hrefDisqus").href + '/embed.js');
-        }
-      }
-    }(window, document);</script>
+  Renders exactly one provider, chosen by `comments.provider` in _config.yml:
+  hyvor, giscus, utterances or disqus.
 
-{% elsif provider == "utterances" %}
-    {% assign utterances = site.utterances %}
-    {% if utterances.repo %}
-        <script src="https://utteranc.es/client.js"
-                repo="{{ utterances.repo }}"
-                issue-term="{{ utterances.issue-term }}"
-                label="{{ utterances.label }}"
-                theme="{{ utterances.theme }}"
-                crossorigin= "anonymous"
-                async>
-        </script>
-    {% endif %}
+  Comment threads are keyed by the page path (`page.url`), not an absolute URL,
+  so they stay attached to their pages if `url:` or the domain ever changes.
+{%- endcomment -%}
+{% assign provider = site.comments.provider %}
+
+{% if provider == "hyvor" %}
+    <div id="hyvor-talk-view">
+        <script async src="https://talk.hyvor.com/embed/embed.js" type="module"></script>
+        <hyvor-talk-comments
+                website-id="16918"
+                page-id="{{ page.url }}"
+        ></hyvor-talk-comments>
+    </div>
+
 {% elsif provider == "giscus" %}
     {% assign giscus = site.giscus %}
     {% if giscus.repo %}
@@ -54,14 +32,43 @@
                 async>
         </script>
     {% endif %}
-{% endif %}
 
-{% if provider == "hyvor" %}
-    <div id="hyvor-talk-view">
-        <script async src="https://talk.hyvor.com/embed/embed.js" type="module"></script>
-        <hyvor-talk-comments
-                website-id="16918"
-                page-id="{{ page.url | absolute_url }}"
-        ></hyvor-talk-comments>
-    </div>
+{% elsif provider == "utterances" %}
+    {% assign utterances = site.utterances %}
+    {% if utterances.repo %}
+        <script src="https://utteranc.es/client.js"
+                repo="{{ utterances.repo }}"
+                issue-term="{{ utterances.issue-term }}"
+                label="{{ utterances.label }}"
+                theme="{{ utterances.theme }}"
+                crossorigin="anonymous"
+                async>
+        </script>
+    {% endif %}
+
+{% elsif provider == "disqus" %}
+    {% assign disqus = site.disqus | default:site.disqus_shortname %}
+    {% if disqus %}
+        <div id="disqus_thread"></div>
+        <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript" rel="nofollow">comments powered by Disqus.</a></noscript>
+        <script>!function(w, d) {
+          if (d.getElementById("disqus_thread")) {
+            if (w.DISQUS) {
+              w.DISQUS.reset({
+                reload: true,
+                config() {
+                  this.page.url = w.location.href;
+                  this.page.title = d.title;
+                },
+              });
+            } else {
+              w.disqus_config = function disqusConfig() {
+                this.page.url = w.location.href;
+                this.page.title = d.title;
+              };
+              w.loadJSDeferred(d.getElementById("_hrefDisqus").href + '/embed.js');
+            }
+          }
+        }(window, document);</script>
+    {% endif %}
 {% endif %}
