@@ -36,6 +36,16 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+      # Hydejack PRO is a licensed theme kept in a private repo. The Gemfile loads it
+      # from ./#jekyll-theme-hydejack, so it must be in place before `bundle install`
+      # runs in Setup Ruby.
+      - name: Fetch licensed theme
+        uses: actions/checkout@v7
+        with:
+          repository: MughilM/hydejack-pro
+          ssh-key: ${{ secrets.HYDEJACK_DEPLOY_KEY }}
+          path: '#jekyll-theme-hydejack'
+          persist-credentials: false
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
