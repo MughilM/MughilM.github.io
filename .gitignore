@@ -11,3 +11,6 @@ assets/fonts/Benedikt/
 
 # macOS folder metadata
 .DS_Store
+
+# Licensed Hydejack PRO theme (private repo MughilM/hydejack-pro), cloned here locally and in CI.
+/\#jekyll-theme-hydejack/
