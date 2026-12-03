@@ -23,13 +23,13 @@ tags: [45_diff]
 
 In this case, we will count the complement as that is a smaller set. Then we will subtract it from the whole set of numbers. The complement is "hexadecimal numbers that are *missing* at least one of 0, 1, or A."
 
-With $n$ digits (none starting with 0), we can choose any of the 15 non-zero numbers for the first digit, and then anythnig for the rest of the $n-1$ digits. Thus, in total there are $15\times 16^{n-1}$ $n$-digit hexadecimal numbers. From this, we **subtract** the number of hexadecimal numbers that are missing 0, 1, or A.
+With $n$ digits, we can choose any of the 15 non-zero numbers for the first digit, and then anything for the rest of the $n-1$ digits. Thus, in total there are $15\times 16^{n-1}$ $n$-digit hexadecimal numbers. From this, we **subtract** the number of hexadecimal numbers that are missing 0, 1, or A.
 
 * Missing 0: With 0 removed, we have 15 choices for each digit, in total there are $15^n$.
 * Missing 1: We have 15 choices, but only 14 for the first digit (0 is still there), so in total $14\times 15^{n-1}$.
 * Missing A: Same as the above case, $14\times 15^{n-1}$.
 
-So in total, there are $15^n+2\times 14\times 15^{n-1}$. However, we double-counted instances where the number is missing two of the above digits ("BA3" for example, is missing both 0 and 1). We **add** back in all numbers that have two of the above missing.
+So in total, there are $15^n+2\times 14\times 15^{n-1}$. However, we _double-counted_ instances where the number is missing two of the above digits ("BA3" for example, is missing both 0 and 1). We **add** back in all numbers that have two of the above missing.
 * Missing 0 and 1: There are 14 choices for each digit, so in total $14^n$.
 * Missing 0 and A: Same as above case, $14^n$.
 * Missing 1 and A: We have 13 choices for the first digit (0 is still there) and 14 for the rest, in total $13\times 14^{n-1}$.

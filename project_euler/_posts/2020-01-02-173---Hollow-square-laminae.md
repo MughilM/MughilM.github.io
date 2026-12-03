@@ -18,7 +18,7 @@ tags: [30_diff]
 
 To count the different ways, we can keep the **distance between the hole and the larger side** constant, and count how many laminae can be made with that distance. In the first square in the example, the distance between the hole and the side is 2, while in the 2nd square, the distance is 1. 
 
-If we keep the distance constant, we will vary the size of the hole. Given the hole side length $s_h$ and the distance to the side as $k$, the number of tiles needed is difference in areas. The hole area is $s_h^2$, while the area of the larger square is $(s_h+2k)^2$.
+Given the hole side length $s_h$ and the distance to the side as $k$, the number of tiles needed is the difference in areas. The hole area is $s_h^2$, while the area of the larger square is $(s_h+2k)^2$.
 
 $$
 (s_h+2k)^2-s_h^2=s_h^2+4ks_h+4k^2-s_h^2 = 4k(s_h+k)

@@ -31,7 +31,7 @@ Instead, what we can do instead is find a **list of candidate solutions** and pi
 ## Finding an upper bound
 We need an upper bound $B$ such that there is some $n<B$ with at least 4 million solutions. We can use the _factorial_ function here, as it's one of the most fastest growing functions. We can find the least $K$ such that $K!$ has at least 4 million solutions. Recall we need the prime factorization of $K!$ in order to find the number of solutions. [Legendre's formula](https://en.wikipedia.org/wiki/Legendre's_formula), which utilizes divisibility to find the pwoer of each prime, can help us with this.
 
-Once we've found the prime factorization of $K!$, we know the minimum solution must exist below it. At this point, we can loop through all possible values of the exponents, since we have the maximum prime number possible (47) and we have limits on each individual exponent.
+Once we've found the prime factorization of $K!$, we know the minimum solution must exist below it. Then we loop through all possible values of the exponents.
 
 This is done with recursion, where we can also decrease the remaining upper bound as we go e.g. if we have $2^8$ in our product so far, then the rest of the product shouldn't exceed $\frac{K!}{2^8}$. Our final roadmap is as follows:
 1. Find the least integer $K$ such that $K!$ has at least 4 million solutions, or 8 million factors.
