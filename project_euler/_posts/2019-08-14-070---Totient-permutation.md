@@ -21,7 +21,7 @@ $$
 \phi(n) = n\prod_{p|n}\left(1-\frac{1}{p}\right)
 $$
 
-Notice that $\left(1-\frac{1}{p}\right)$ is something less than 1. Thus, the **more** prime factors we have, the **smaller** $\phi(n)$ will be. If $n$ is prime, then $\phi(n)=n-1$. However, $n-1$ will never be a permutation of $n$. The next case is when $n$ has 2 prime factors. If $n=p_1p_2$, then
+Notice that $\left(1-\frac{1}{p}\right)$ is less than 1. Thus, the **more** prime factors we have, the **smaller** $\phi(n)$ will be. If $n$ is prime, then $\phi(n)=n-1$. However, $n-1$ will never be a permutation of $n$. The next case is when $n$ has 2 prime factors. If $n=p_1p_2$, then
 
 $$
 \begin{aligned}

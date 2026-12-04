@@ -21,9 +21,9 @@ tags: [20_diff]
 {:.lead}
 * * *
 
-Due to the sum, the primes need to be less than $\sqrt{50000000}=7071.068$. We can easily generate all primes up to this limit, and subsequently choose a prime fourth power, third power, and second power on down.
+The primes need to be less than $\sqrt{50000000}=7071.068$. We can generate all primes up to this limit, and subsequently choose a prime fourth power, third power, and second power on down.
 
-Once we've chosen a prime to represent the fourth power, we subtract this from fifty million, and take the cube root to obtain the maximum prime that can be cubed.We do the same with the square root. With this method, we can greatly reduce the number of primes we have to test. We use a boolean sieve which we sum at the end in order to count the numbers.
+Once we've chosen a prime to represent the fourth power, we subtract this from fifty million, and take the cube root to obtain the maximum prime that can be cubed. We do the same with the square root. With this method, we can greatly reduce the number of primes we have to test. We use a boolean sieve which we sum at the end in order to count the numbers.
 ```python
 # file: "problem087.py"
 def sieve(n):

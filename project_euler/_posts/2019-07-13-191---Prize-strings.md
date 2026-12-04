@@ -12,18 +12,19 @@ tags: [35_diff]
 > Although there are eight-one trinary strings for a 4-day period that can be formed, exactly forty-three strings would lead to a prize:
 >
 > <pre>
->     OOOO OOOA OOOL OOAO OOAA OOAL OOLO OOLA OAOO OAOA
+> OOOO OOOA OOOL OOAO OOAA OOAL OOLO OOLA OAOO OAOA
 > OAOL OAAO OAAL OALO OALA OLOO OLOA OLAO OLAA AOOO
 > AOOA AOOL AOAO AOAA AOAL AOLO AOLA AAOO AAOA AAOL
 > AALO AALA ALOO ALOA ALAO ALAA LOOO LOOA LOAO LOAA
 > LAOO LAOA LAAO
 > </pre>
 >
+>
 > How many "prize" strings exist over a 30-day period?
-{:.lead}
+> {:.lead}
 * * *
 
-We want all strings of length $n$ where we **do not** have 3 consecutive A's **nor** more than one L. It's easier to count the complement, and subtract from the total. So we'll find the number of strings with less than 2 L's and 3 consecutive A's.
+We want all strings of length $n$ where we **do not** have 3 consecutive A's **nor** more than one L. It's easier to count the complement, and subtract from the total. So we'll find the number of strings with _less than 2 L's and 3 consecutive A's._
 ## Less than 2 L's
 We break this up into two cases: strings without any L's, and strings with exactly one L:
 * **Zero L's**: Our only option is "O" or "A" for each letter. With $n$ letters, there are $2^n$ such strings.
@@ -51,7 +52,7 @@ We can still break these into cases:
 * **Ends with "O"**: The first $n-1$ must be one of $g(n-1)$ strings. You can immediately see what the next two cases amount to.
 * **Ends with "OA"**: $g(n-2)$.
 * **Ends with "OAA"**: $g(n-3)$.
-* **Ends with "L"**: This is one of the extra cases we must consider. In this case, the first $n-1$ characters *must contain 3 consecutive A's*. How many strings is that? Well that's just the $f(n-1)$ we calculated in the previous section!
+* **Ends with "L"**: This is one of the extra cases we must consider. In this case, the first $n-1$ characters *must contain 3 consecutive A's*. How many strings is that? That's just the $f(n-1)$ we calculated in the previous section!
 * **Ends with "LA"**: The first $n-2$ must have "AAA", which count for $f(n-2)$ strings.
 * **Ends with "LAA"**: $f(n-3)$.
 
@@ -95,4 +96,4 @@ Running this short code, we get
 1918080160
 7.449999999997736e-05 seconds.
 ```
-Therefore, there are **1918080160** such prize strinsg for 30 days.
+Therefore, there are **1918080160** such prize strings for 30 days.

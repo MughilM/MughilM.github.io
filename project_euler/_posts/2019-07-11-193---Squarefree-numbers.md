@@ -15,8 +15,8 @@ The opposite of squarefree is **squareful**. There are fewer squareful numbers t
 
 To count the number of squareful numbers, we use the principle of inclusion/exclusion, as follows.
 1. **Add** the numbers that contain a single square prime i.e. multiples of 4, 9, 16, etc.
-2. When we do step 1, we double-added numbers that had **two** square prime factors (multiples of 36, 64, etc.), so we **subtract** these numbers. 
-3. We double-subtracted the numbers that had **three** square prime factors (900 is the smallest such number), so we **add** these back in.
+2. **Subtract** the numbers that have **two** square prime factors (multiples of 36, 64, etc.)
+3. **Add** numbers with **three** square prime factors (900 is the smallest)
 4. ...Continue alternating adding and subtracting numbers with 4, 5, … square prime factors, until the limit is crossed.
 
 Given the upper limit $L$ and the product $P$, the number of multiples is simply $\lfloor L/P^2\rfloor$, which we will use to prevent looping through all the multiples, and instead only worry about the distinct square prime factors.

@@ -13,7 +13,7 @@ tags: [70_diff]
 {:.lead}
 * * *
 
-This is one of my favorite problems that I've solved for. As for the circle, it passes through 4 points of a square with side length $N$. Since it circumscribes the square the diameter of the circle is the diagonal of the square, namely $N\sqrt{2}$. The radius is then $N\sqrt{2}/2$. Both the circle and square also have the same center. Therefore, the center of the circle is $(N/2, N/2)$. So, our equation for this circle is 
+This is one of my favorite problems that I've solved. As for the circle, it passes through 4 points of a square with side length $N$. Since it circumscribes the square the diameter of the circle is the diagonal of the square, namely $N\sqrt{2}$. The radius is then $N\sqrt{2}/2$. Both the circle and square also have the same center. Therefore, the center of the circle is $(N/2, N/2)$. So, our equation for this circle is 
 
 $$
 \left(x-\frac{N}{2}\right)^2+\left(y-\frac{N}{2}\right)^2=\frac{N^2}{2}
@@ -32,7 +32,7 @@ To summarize the key points:
 This is all well and good, but there is one catch with this problem.
 
 ## Grant's Circle vs. Our Circle
-The circle in the video is centered at the origin and has radius $\sqrt{N}$, while our circle doesn't have that center, nor that radius. If $N$ is even, then our circle lands at a lattice point, which we can translate back to the origin and compute that way. However, if $N$ is odd, then it doesn't land a lattice point. 
+The circle in the video is centered at the origin and has radius $\sqrt{N}$. These are different than our circle. If $N$ is even, then our circle lands at a lattice point, which we can translate back to the origin and compute that way. However, if $N$ is odd, then it doesn't land a lattice point. 
 
 But I claim that we can transform our existing problem into exactly the one shown in the video. In other words, the two circles
 
@@ -80,7 +80,7 @@ $$
 The last equation is a circle centered on the origin. Additionally, factors of 2 don't affect count, which means this crosses the same amount of lattice points.
 
 ## Working Through the Problem's Example
-We have convinced ourselves that the problem circle will cross the same amount of lattice points as the one that is centered on the origin with radius $N$. I'll quickly work through the given example in the problem, where $N=10000$. We need to factorize the radius $10000^2 = 10^8$.
+Now that we've established that the two circles will cross the same number of lattice points, I'll quickly work through the given example in the problem, where $N=10000$. We need to factorize the radius $10000^2 = 10^8$.
 
 The video was dealing with a circle with radius $\sqrt{N}$ and he factorized $N$. Here, we have a radius of $N$ and so we must factorize $N^2$
 {:.note}
@@ -91,7 +91,7 @@ Each exponent of the factorization of $N^2$ will be **even**. If Gaussian primes
 ## Solving the Problem
 This problem is actually asking for the **inverse** of what we just did. Given the number of points $P$, what values of $N$ whose circles cross that number of points?
 
-We can work backwards. If we know $P$, we can divide by 4, and find the factorization of $P$. For example, in the problem, the anwser is 36. Divide by 4 and we get 9. This means in the prime exponents, we have either **one 8**, or **two exponents that are 2 (3 times 3 = 9)**. We can include another non-Gaussian prime in our factorization, and so another solution to this is $2^4\times 5^2\times 13^2=67600=260^2$. Since Gaussian primes are squared and don't affect the count, here's another solution: $2^2\times 3^2\times 5^2\times 7^2\times 17^2 = 12744900 = 3570^2$. To get all values of $N$ below a limit $L$, we need to mix and match the exponents of the non-Gaussian primes (5, 13, 17, etc.) with the exponents of 2 and the Gaussian primes.
+We can work backwards. If we know $P$, we can divide by 4, and find the factorization of $P$. For example, in the problem, the anwser is 36. Divide by 4 and we get 9 _This represents the product of the exponents, after we add one to each exponent_. This means in the prime exponents, we have either **one 8**, or **two exponents that are 2 (3 times 3 = 9)**. We can include another non-Gaussian prime in our factorization as well. Another solution would be $2^4\times 5^2\times 13^2=67600=260^2$. Since Gaussian primes are squared and don't affect the count, here's another solution: $2^2\times 3^2\times 5^2\times 7^2\times 17^2 = 12744900 = 3570^2$. To get all values of $N$ below a limit $L$, we need to mix and match the exponents of the non-Gaussian primes (5, 13, 17, etc.) with the exponents of 2 and the Gaussian primes.
 
 Here's another we look at the example. Since we need the exponents in $N^2$ to either be 8 or two 2s, the exponents in $\mathbf{N}$ need to be either 4 or two 1s (because we are squaring which doubles the exponents). We're almost at the point where we can get an algorithm to search all $N$ up to $L$.
 
@@ -181,4 +181,4 @@ Finally, running this monster code gives us
 271204031455541309
 7.3993970000000004 seconds.
 ```
-Therefore, the sum of all $N<10^{11}$ where the circle passes through exactly 420 lattice points is **271204031455541309**. A massive number for a problem that took a massive amount of time.
+Therefore, the sum of all $N<10^{11}$ where the circle passes through exactly 420 lattice points is **271204031455541309**.

@@ -36,7 +36,7 @@ tags: [50_diff]
 {:.lead}
 * * *
 
-I had to do a bit of research as to when exactly the golden nuggets occur, but it was worth it. Firstly though, infinite series are a tad annoying to work with, so I came up with a closed form formula for it.
+Let's first convert the infinite series into a closed form formula so it's easier to work with:
 
 $$
 \begin{aligned}
@@ -72,7 +72,7 @@ $$
 \end{aligned}
 $$
 
-Regardless of what happens with the other terms, the **discriminant has to evaluate to a perfect square.** This will lead to $x$ being rational and a golden nugget.
+ For $x$ to be rational, **the discriminant has to evaluate to a perfect square.**
 
 ## Finding when the discriminant is a perfect square
 This is where I had to some digging, and found a great paper by Dae S. Hong, [When is the Generating Function of the Fibonacci Numbers an Integer?](https://www.researchgate.net/profile/Dae-Hong-3/publication/280034292_When_Is_the_Generating_Function_of_the_Fibonacci_Numbers_an_Integer/links/627db982973bbb29cc79d231/When-Is-the-Generating-Function-of-the-Fibonacci-Numbers-an-Integer.pdf). All credit goes to the author for the insights. I've purposely written it as a sum of two squares to signify that we are in fact looking for Pythagorean triples of that form. I experimented and found the first 4 values where it results in a perfect square.
@@ -82,9 +82,8 @@ This is where I had to some digging, and found a great paper by Dae S. Hong, [Wh
 | 15    | 34                   | $\frac{3}{5}$   |
 | 104   | 233                  | $\frac{8}{13}$  |
 | 714   | 1597                 | $\frac{21}{34}$ |
-Notice the numerator and denominator of the $x$ values. They are consecutive Fibonacci numbers! This shouldn't come as a surprise since we started with a Fibonacci series.
 
-If we assume $x=\frac{F_n}{F_{n+1}}$ and plug it into $A_F(x)$, we get
+Notice the numerator and denominator of the $x$ values. They are consecutive Fibonacci numbers! If we assume $x=\frac{F_n}{F_{n+1}}$ and plug it into $A_F(x)$, we get
 
 $$
 \begin{aligned}
@@ -104,7 +103,7 @@ $$
 A_F\left(\frac{F_n}{F_{n+1}}\right) = (-1)^nF_nF_{n+1}
 $$
 
-We get an integer! With reference to the table above, $A_F(x)=2$ corresponds to $n=2$, and $A_F(x)=15$ corresponds to $n=4$. Our golden nuggets occur when $n$ is even. The reason is that when $n$ is odd, $(-1)^n$ will result in $A_F(x)$ being negative. However, $x$ is still positive, and when plugging that in to our infinite series, means the series is positive as well. Thus, having $n$ be odd is a mismatch to the infinite series definition.
+We get an integer! With reference to the table above, $A_F(x)=2$ corresponds to $n=2$, and $A_F(x)=15$ corresponds to $n=4$. Our golden nuggets occur when $n$ is even. The reason is that when $n$ is odd, $(-1)^n$ will result in $A_F(x)$ being negative.
 
 ## Evaluation
 Since $n$ is even, we can write it as $2k$. This means the $k^{\text{th}}$ golden nugget is

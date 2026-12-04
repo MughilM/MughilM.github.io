@@ -23,7 +23,7 @@ $$
 c^2-4\left(\frac{1}{2}ab\right) = c^2-2ab = a^2+b^2-2ab = (a-b)^2
 $$
 
-SquareSquare rooting this expression gets us the side length of $a-b$. Since we don't know which variable is bigger, we can take the absolute value. **Therefore, this means the triples we are interested are those where $\mathbf{|a-b|=1}$**. 
+Square rooting this expression gets us the side length of $a-b$. Since we don't know which variable is bigger, we can take the absolute value. **Therefore, this means the triples we are interested are those where $\mathbf{|a-b|=1}$**. 
 
 Repeatedly appling the $B$ matrix preserves exactly this property. We do not need to run our recursive function, and just keep multiplying by $B$ until we surpass the perimeter threshold.
 ```python
