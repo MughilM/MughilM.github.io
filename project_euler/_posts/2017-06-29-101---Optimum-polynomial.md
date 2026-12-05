@@ -38,8 +38,7 @@ tags: [35_diff]
 {:.lead}
 * * *
 
-The entire problem revolves around **how we find the polynomial function given a sequence of numbers?**
-The mentioning of "common difference" in the problem statement. Essentially, **we keep taking the difference between consecutive terms in the sequence, until we are left with a common difference.** Let the number of times we take the difference be $t$, and the difference itself be $d$. Then, the coefficient of the $n^t$ term in our $OP$ is $\frac{d}{t!}$.
+The entire problem revolves around **how we find the polynomial function given a sequence of numbers?** We utilize the _common difference_. We repeatedly take the difference between consecutive terms, until we are left with a common difference between each term. Let the number of times we take the difference be $t$, and the difference itself be $d$. Then, the coefficient of the $n^t$ term in our $OP$ is $\frac{d}{t!}$.
 
 Some intuition as to why this is the case. Taking the difference between terms amounts to finding the rate of change in our sequence. In calculus, this can equivalent to a derivative. Going further, taking the difference $t$ times amounts to taking the $t^{\text{th}}$ derivative. Recall from calculus that the derivative of $x^t$ is $tx^{t-1}$. The second derivative is $t(t-1)x^{t-2}$, and so on. The $t^{\text{th}}$ derivative will be $t!$, as the exponent to the $x$ term will be zeroed out. We offset this constant in our term, as well as multiply the actual difference we see. 
 
@@ -56,7 +55,7 @@ Subtracted off, we have $\{6,22,70,168,334\}-\{3,24,81,192,375\}=\{3,-2,-11,-24,
 * **1st difference:** -5, -9, -13, -17
 * **2nd difference:** -4, -4, -4
 
-Our common difference occurred at the 2nd level and is $-4$, so this means the next term is $$\frac{-4}{2!}n^2=\frac{-4}{2}n^2 = -2n^2$.
+Our common difference occurred at the 2nd level and is $-4$, so this means the next term is $\frac{-4}{2!}n^2=\frac{-4}{2}n^2 = -2n^2$.
 
 Subtracting it off results in a sequence of 5, 6, 7, 8, 9. We see immediately that the comman difference is 1, so the next term is $n$. Subtracting off one final time we have a sequence of all 4s, which means the last term is just 4. Together, the polynomial is $\mathbf{3n^3-2n^2+n+4}$.
 ### Back to the problem…

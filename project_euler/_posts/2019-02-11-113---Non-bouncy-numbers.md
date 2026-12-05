@@ -22,7 +22,7 @@ With [#112 - Bouncy numbers](/blog/project_euler/2019-02-11-112---Bouncy-numbers
 From the problem, a number will fall into 3 distinct groups: an increasing number, a decreasing number, or neither. The former two collectively refer to non-bouncy numbers. 
 
 ## Increasing numbers
-One important note is that the number of increasing numbers differs depending on **what digit the number starts with.** For example, there are 5 two-digit increasing numbers that start with 5 (55-59), but only 2 that start with 8 (88 and 89). It appears, at least in the two-digit case, that the number of increasing numbers starting with digit $d$ is $10-d$.
+The number of increasing numbers differs depending on **what digit the number starts with.** For example, there are 5 two-digit increasing numbers that start with 5 (55-59), but only 2 that start with 8 (88 and 89). It appears, at least in the two-digit case, that the number of increasing numbers starting with digit $d$ is $10-d$.
 
 In the 3-digit case, something interesting case. Let's say our 3-digit number starts with 4. This means the next digit can be anything between 4-9. However, now we are essentially finding all two-digit increasing numbers that start with 4-9. The sum of these gives us the number of 3-digit increasing numbers that start with 4. The same logic can be used to see how many there are that start with each digit.
 

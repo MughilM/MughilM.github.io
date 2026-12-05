@@ -41,7 +41,7 @@ tags: [15_diff]
 {:.lead}
 * * *
 
-To calculate the digit factorial sum, I'll be taking a mathematical approach, instead of converting to string and iterating, as that could slow things down. The ones digit in a number $n$ is obtained through $n\mod 10$. Meanwhile, $\lfloor n/10 \rfloor$ will delete the last digit. Using these two operations we can go through each digit without converting to a string.
+To calculate the digit factorial sum, I'll be taking a mathematical approach as converting to a string and iterating will slow things down. The ones digit in a number $n$ is obtained through $n\mod 10$. Meanwhile, $\lfloor n/10 \rfloor$ will delete the last digit. Using these two operations we can go through each digit without converting to a string.
 
 Because we are dealing with chains, during calculation of the current chain, anytime we encounter a number whose chain length has already been calculated, we can immediately stop calculation and add the length. This drastically reduces the number of computations we need to do.
 

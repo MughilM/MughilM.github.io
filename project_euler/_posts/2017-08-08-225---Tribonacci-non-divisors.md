@@ -17,7 +17,7 @@ If $a$ is divisible by $b$, then $a\equiv 0\mod b$. This sequence is very closel
 
 Since the Tribonacci series is built the same way, we will get the same repeating sequence. So when we test to see if a number divides the sequence, we only need to test the values in the period.
 
-When does the sequence repeat. The first 3 values are all ones, which are less than any number we test. Therefore, the modular of this will still be 1. After the first 3 ones, **if we encounter 3 ones again, then the sequence has repeated.**
+_When does the sequence repeat?_ The first 3 values are all ones, which are less than any number we test. Therefore, the modular of this will still be 1. After the first 3 ones, **if we encounter 3 1's again, then the sequence has repeated.**
 
 If we encounter a 0 anywhere in the sequence, then we stop checking and move to the next odd number.
 ```python

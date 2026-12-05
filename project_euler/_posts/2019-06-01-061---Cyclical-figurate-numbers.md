@@ -26,7 +26,9 @@ tags: [20_diff]
 {:.lead}
 * * *
 
-It is very inefficient to check every possible set of 6 numbers, as there are 6 different types. However, we can create a ~search tree", where we continuously cut down the list of valid numbers. For example, suppose we pick the smallest 4-digit octagonal number $P_{8,19}=1045$. If we assume the next number in the chain is heptagonal, then the _only_ possible value is $P_{7,43}=4558$. Next, no 4-digit hexagonal, pentagonal, or square numbers start with 58. Only the triangular number $P_{3,108}=5886$ can follow. We keep going with the process. Eventually, if it's an invalid solution, we will reach a point where no remaining number starts with the two digits we need, and we start the search with the next octagonal number.
+It is very inefficient to check every possible set of 6 numbers, as there are 6 different types. However, we can create a "search tree", where we continuously cut down the list of valid numbers. 
+
+For example, suppose we pick the smallest 4-digit octagonal number $P_{8,19}=1045$. If we assume the next number in the chain is heptagonal, then the _only_ possible value is $P_{7,43}=4558$. Next, no 4-digit hexagonal, pentagonal, or square numbers start with 58. Only the triangular number $P_{3,108}=5886$ can follow. We keep going with the process. Eventually, if it's an invalid solution, we will reach a point where no remaining number starts with the two digits we need, and we start the search with the next octagonal number.
 
 Our function will be a recursive one, and additionally, if a number has a 0 in the third position, then it's impossible to form a chain, as that would mean the next number starts with 0.
 

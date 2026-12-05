@@ -13,7 +13,7 @@ tags: [35_diff]
 {:.lead}
 * * *
 
-The first question we will tackle is **when does an almost equilateral triangle have integral area?** From the description, it is clear that almost equilateral triangles are simply isosceles triangles. Finding the area of an isosceles triangle is straightforward. Let $x$ be the base, and $y$ be the two sides that are equal. If you drop a straight line to the base in an isosceles triangle, then it is perpendicular to the base.
+The first question we will tackle is **when does an almost equilateral triangle have integral area?** From the description, it is clear that almost equilateral triangles are simply isosceles triangles. Finding the area of an isosceles triangle is straightforward. Let $x$ be the base, and $y$ be the two sides that are equal.
 
 ![triangleImg](/assets/img/project_euler/p094.png){:style="display:block; margin-left:auto; margin-right:auto"}
 The area of our triangle is $\frac{1}{2}x\sqrt{y^2-(x/2)^2}$. This is an integer when $x$ is even and $y^2-(x/2)^2$ is a perfect square. Put another way, if $h$ is our height, it means that $\mathbf{(x/2, h, y)}$ is a Pythagorean triple.

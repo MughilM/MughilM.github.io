@@ -21,7 +21,7 @@ tags: [25_diff]
 {:.lead}
 * * *
 
-We do $n\mod 10^d$ to get the **last** $d$ digits of a number. To find the **first** $d$ digits of a number after the first digit, we can do $\lfloor n/10^d\rfloor$. To get the actual first diigt, we need to do $\log_{10}$, which gets us the number of digits minus one.Subtract this by 10, put it as the power, and we have a way to get the first $d$ digits of a number.
+We do $n\mod 10^d$ to get the **last** $d$ digits of a number. To find the **first** $d$ digits of a number after the first digit, we can do $\lfloor n/10^d\rfloor$. To get the actual first digit, we need to do $\log_{10}$, which gets us the number of digits minus one. Subtract this by 10, put it as the power, and we have a way to get the first $d$ digits of a number.
 
 Finding the leading digits of a number is generally a bit more expensive, so we'll only perform that calculation if we have a 1-9 pandigital at the end. At each step, we perform $F_k\mod 10^9$, and if we see a pandigital, we then perform $\lfloor F_k/10^{\lfloor \log_{10}F_k\rfloor - 8}\rfloor$. To test whether a number is pandigital, we convert to a string, and the convert it to a set. We then compare it to the set of the digits 1-9. If they're the same, then it's pandigital.
 ```python

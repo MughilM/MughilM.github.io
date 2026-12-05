@@ -33,7 +33,7 @@ tags: [25_diff]
 
 [#39 - Integer right triangles](/blog/project_euler/2016-05-17-039-Integer-right-triangles){:.heading.flip-title} is extremely similar to this. Like that problem, we will generate the sides of the triangles first. The method of generating the triples will be the same as that problem. Please consult that write-up on the actual method of generation.
 
-The method only generates primitive triples however. We need to take multiples in order to properly check anything. We calculate each perimeter and add to a list. Then `np.unique()` along with `return_counts=True` will allow us to which values occur only once. 
+However, the method only generates primitive triples. We need to take multiples in order to properly check anything. We calculate each perimeter and add to a list. Then `np.unique()` along with `return_counts=True` will allow us to which values occur only once. 
 ```python
 # file: "problem075.py"
 maxi = 1500000

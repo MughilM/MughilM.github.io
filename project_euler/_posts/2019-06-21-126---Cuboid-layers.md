@@ -5,13 +5,13 @@ date: 2019-06-21 09:21
 number: 126
 tags: [55_diff]
 ---
-> The minimum number of cubes to cover every visible face on a cuboid measuring 3 x 2 x 1 is twenty-two.
+> The minimum number of cubes to cover every visible face on a cuboid measuring 3 × 2 × 1 is twenty-two.
 > 
 > ![p126](/assets/img/project_euler/p126.png){:style="display:block; margin-left:auto; margin-right:auto"}
 > 
 > If we then add a second layer to the solid it would require forty-six cubes to cover every visible face, the third layer would require seventy-eight cubes, and the fourth layer would require one-hundred and eighteen cubes to cover every visible face.
 >
-> However, the first layer on a cuboid measuring 5 x 1 x 1 also requires twenty-two cubes; similarly the first layer on cuboids measuring 5 x 3 x 1, 7 x 2 x 1, 11 x 1 x 1 all contain forty-six cubes.
+> However, the first layer on a cuboid measuring 5 × 1 × 1 also requires twenty-two cubes; similarly the first layer on cuboids measuring 5 × 3 × 1, 7 × 2 × 1, 11 × 1 × 1 all contain forty-six cubes.
 >
 > We shall define $C(n)$ to represent the number of cuboids that contain $n$ cubes in one of its layers. So $C(22) = 2, C(46) = 4, C(78) = 5$, and $C(118) = 8$.
 >
@@ -23,7 +23,7 @@ tags: [55_diff]
 
 We need to find a formula for the number of cubes given the initial dimensions and the layer. Then we need some bounds on the dimensions and layer amounts to perform an exhaustive search.
 ## Formula for the number of cubes
-Since we are completely covering the previous layer, the number of cubes will depend on the surface area of the initial cuboid. In the example, the surface area of the $3\times 2\times 1$ cuboid is 22, so we need 22 cubes for this first layer. Calculating the surface area after that is tricky, and the following graphic will help visualize the cubes. he squares marked in blue are where the "surface-area" cubes will lie, and then ones marked on red squares are where the rest will lie. These squares in red are repeated 4 times throughout the cuboid, so we multiply by 4 as shown.
+Since we are completely covering the previous layer, the number of cubes will depend on the surface area of the initial cuboid. In the example, the surface area of the 3 × 2 × 1 cuboid is 22, so we need 22 cubes for this first layer. Calculating the surface area after that is tricky, and the following graphic will help visualize the cubes. the squares marked in blue are where the "surface-area" cubes will lie, and then ones marked on red squares are where the rest will lie. These squares in red are repeated 4 times throughout the cuboid, so we multiply by 4 as shown.
 
 ![p126_drawing](/assets/img/project_euler/p126_drawing.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
@@ -33,7 +33,7 @@ From the 3rd layer on, we get extra _corner_ cubes that do not get completely co
 
 ![p126_2layer](/assets/img/project_euler/p126_2layer.png){:style="display:block; margin-left:auto; margin-right:auto"}
 
-Now, if we were to cover it with the cubes we accounted for using the formula, here is what we cover. Remember, we cover the original shape, and the sides for each previous layer.
+If we were to cover it with the cubes we accounted for using the formula, here is what we cover. Remember, we cover the original shape, and the sides for each previous layer.
 
 ![Image not found: /assets/img/project_euler/p126_3layer.png](/assets/img/project_euler/p126_3layer.png "Image not found: /assets/img/project_euler/p126_3layer.png"){:style="display:block; margin-left:auto; margin-right:auto"}
 
@@ -44,7 +44,7 @@ Cubes(\ell, w, h, k) = 2(\ell w+\ell h + wh) + 4(\ell + w + h + k - 2)(k-1)
 $$
 
 ## Finding $C(n)$
-To avoid looking at duplicate cubes, I'll assume that $\ell\geq w\geq h$. The method will examine all possible cuboid dimensions **given the layer**. Thus, we will start from the 1st layer, look at all cuboids whose first layer cubes don't exceed a limit, then move onto the 2nd layer and do the same thing. We keep going until the worst-case cuboid (a 1 x 1 x 1) will exceed the cubes limit on the $k^{\text{th}}$ layer.
+To avoid looking at duplicate cubes, I'll assume that $\ell\geq w\geq h$. The method will examine all possible cuboid dimensions **given the layer**. Thus, we will start from the 1st layer, look at all cuboids whose first layer cubes don't exceed a limit, then move onto the 2nd layer and do the same thing. We keep going until the worst-case cuboid (a 1 × 1 × 1) will exceed the cubes limit on the $k^{\text{th}}$ layer.
 
 To find bounds on the dimensions given the layer, we look at worst-case cuboids. If we leave the length to be variable, then in the worst-case, we have $w = h = 1$. If our cubes limit is $N$, then plugging in these values into our equation means we have 
 

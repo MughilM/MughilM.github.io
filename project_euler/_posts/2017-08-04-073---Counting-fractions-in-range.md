@@ -21,7 +21,7 @@ tags: [15_diff]
 
 The "set of reduced proper fractions" has a name called the [**Farey sequence**](https://en.wikipedia.org/wiki/Farey_sequence). The link also shows how to generate the fractions **in order** given two consecutive fractions in the sequence.
 
-Paraphrasing the article, if we have two consecutive fractions $a/b$ and $c/d$, then the next fraction is $p/q$ where
+If we have two consecutive fractions $a/b$ and $c/d$, then the next fraction is $p/q$ where
 
 $$
 \begin{aligned}
