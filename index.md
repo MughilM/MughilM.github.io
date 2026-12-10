@@ -7,6 +7,10 @@ cover: true
 
 <!--author-->
 
+## Projects
+
 <!--projects-->
+
+## Posts
 
 <!--posts-->

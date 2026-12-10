@@ -67,6 +67,28 @@ code, pre {
   grid-gap: 20px;
 }
 
+// Three-column card grid on the welcome page (_layouts/welcome.html).
+// Mirrors the theme's .column-1-2 rules in _sass/pro/_projects.scss: full width
+// on small screens, thirds from break-point-1.
+// On wide screens the theme's .columns-break container grows with the viewport
+// (50vw + helper) so that fixed-width cards can spill into the third column;
+// with fixed-width thirds that would let 4, 5 or 6 cards share a row. Instead
+// the container is capped at the width the theme's two columns span (content
+// width + gutter + 1rem right padding), and the cards stay thirds of it.
+// Screen only, so print keeps the theme's 50% columns.
+@media screen {
+  main:not(.layout-resume) {
+    @media (min-width: $break-point-1) {
+      .column-1-3 { width: 33.3333%; }
+    }
+    @media (min-width: $break-point-dynamic) {
+      .columns-thirds.columns-break {
+        width: calc(#{$content-width-5} + 2rem);
+      }
+    }
+  }
+}
+
 // applause-button
 
 applause-button {
