@@ -89,6 +89,38 @@ code, pre {
   }
 }
 
+// Text panel on post cards without an image (_includes/pro/post-card.html):
+// problem number in large figures over a small-caps "Category · difficulty" line,
+// on a faint (5%) tint of the accent colour, in place of the theme's placeholder image.
+.project-card .card-panel-img {
+  background-color: var(--accent-color-highlight);   // theme's 10% tint, for browsers without color-mix()
+  background-color: color-mix(in srgb, var(--accent-color) 5%, transparent);
+  border-top-left-radius: $border-radius;
+  border-top-right-radius: $border-radius;
+}
+.project-card .card-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .35rem;
+  padding: 0 1rem;
+  text-align: center;
+}
+.project-card .card-panel-number {
+  color: var(--accent-color);
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: proportional-nums;   // lining figures, like titles
+}
+.project-card .card-panel-label {
+  color: var(--gray);
+  font-size: .9rem;
+  font-variant-caps: all-small-caps;          // also small-cap figures, like the post date line
+  letter-spacing: .06em;
+}
+
 // applause-button
 
 applause-button {
