@@ -4,6 +4,10 @@ title: "#225 - Tribonacci non-divisors"
 date: 2017-08-08 09:52
 number: 225
 tags: [45_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-07-22-002---Even-Fibonacci-numbers.md
+  - project_euler/_posts/2016-05-06-025---1000-digit-Fibonacci-number.md
+  - project_euler/_posts/2019-06-23-140---Modified-Fibonacci-golden-nuggets.md
 ---
 > The sequence 1, 1, 1, 3, 5, 9, 17, 31, 57, 105, 193, 355, 653, 1201 ... is defined by $T_1=1, T_2=1, T_3=1$ and $T_n=T_{n-1}+T_{n-2}+T_{n-3}$.
 >

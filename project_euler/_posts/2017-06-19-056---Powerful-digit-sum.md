@@ -4,6 +4,10 @@ title: "#56 - Powerful digit sum"
 date: 2017-06-19 19:55
 number: 56
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-08-07-016--Power-digit-sum.md
+  - project_euler/_posts/2015-07-27-013---Large-sum.md
+  - project_euler/_posts/2016-05-09-034---Digit-factorials.md
 ---
 > A googol $\left(10^{100}\right)$ is a massive number: one followed by one-hundred zeros; $100^{100}$ is almost unimaginably large: one followed by two-hundred zeros. Despite their size, the sum of the digits in each number is only 1.
 > 

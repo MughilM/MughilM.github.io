@@ -4,6 +4,10 @@ title: "#308 - An Amazing Prime-generating Automaton"
 date: 2022-05-15 11:07
 number: 308
 tags: [60_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2016-05-06-026---Reciprocal-cycles.md
+  - project_euler/_posts/2015-07-23-005---Smallest-multiple.md
+  - project_euler/_posts/2017-06-19-064---Odd-period-square-roots.md
 ---
 
 > A program written in the programming language Fractran consists of a list of fractions.

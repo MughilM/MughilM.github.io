@@ -3,6 +3,10 @@ layout: post
 title: "#102 - Triangle containment"
 date: 2017-07-06 14:47
 number: 102
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-30-094---Almost-equilateral-triangles.md
+  - project_euler/_posts/2018-06-03-075---Singular-integer-right-triangles.md
+  - project_euler/_posts/2020-05-28-285---Pythagorean-Odds.md
 ---
 > Three distinct points are plotted at random on a Cartesian plane, for which $-1000\leq x,y\leq 1000$, such that a triangle is formed.
 > 

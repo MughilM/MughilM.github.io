@@ -4,6 +4,10 @@ title: "#29 - Distinct powers"
 date: 2016-05-06 22:44
 number: 29
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-07-27-014---Longest-Collatz-sequence.md
+  - project_euler/_posts/2017-08-08-225---Tribonacci-non-divisors.md
+  - project_euler/_posts/2017-06-29-101---Optimum-polynomial.md
 ---
 > Consider all integer combinations of $a^b$ for $2\leq a\leq 5$ and $2\leq b\leq 5$:
 

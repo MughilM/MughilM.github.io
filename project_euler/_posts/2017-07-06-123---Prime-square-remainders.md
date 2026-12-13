@@ -4,6 +4,10 @@ title: "#123 - Prime square remainders"
 date: 2017-07-06 11:03
 number: 123
 tags: [30_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-21-069---Totient-maximum.md
+  - project_euler/_posts/2019-08-14-070---Totient-permutation.md
+  - project_euler/_posts/2019-08-15-087---Prime-power-triples.md
 ---
 > Let $p_n$ be the $n^{\text{th}}$ prime: 2, 3, 5, 7, 11, ..., and let $r$ be the remainder when $(p_n-1)^n + (p_n+1)^n$ is divided by $p_n^2$.
 > 

@@ -4,6 +4,10 @@ title: "#79 - Passcode derivation"
 date: 2017-06-19 11:19
 number: 79
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-20-059---XOR-decryption.md
+  - project_euler/_posts/2015-08-14-022---Names-scores.md
+  - project_euler/_posts/2015-07-27-014---Longest-Collatz-sequence.md
 ---
 > A common security method used for online banking is to ask the user for three random characters from a passcode. For example, if the passcode was 531278, they may ask for the 2nd, 3rd, and 5th characters; the expected reply would be: 317.
 > 

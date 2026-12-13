@@ -4,6 +4,10 @@ title: "#11 - Largest product in a grid"
 date: 2015-07-27 10:07
 number: 11
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-08-07-015---Lattice-paths.md
+  - project_euler/_posts/2017-06-25-085---Counting-rectangles.md
+  - project_euler/_posts/2017-07-27-114---Counting-block-combinations-I.md
 ---
 > In the 20 x 20 grid below, four numbers along a diagonal line have been marked in red:
 > 

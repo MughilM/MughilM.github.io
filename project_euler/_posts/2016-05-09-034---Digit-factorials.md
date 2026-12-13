@@ -4,6 +4,10 @@ title: "#34 - Digit factorials"
 date: 2016-05-09 17:27
 number: 34
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2016-05-07-030---Digit-fifth-powers.md
+  - project_euler/_posts/2015-08-07-016--Power-digit-sum.md
+  - project_euler/_posts/2017-08-08-063---Powerful-digit-counts.md
 ---
 > 145 is a curious number, as 1! + 4! + 5! = 1 + 24 + 120 = 145.
 > 

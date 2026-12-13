@@ -4,6 +4,10 @@ title: "#55 - Lychrel numbers"
 date: 2017-06-19 19:51
 number: 55
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-07-23-004---Largest-palindrome-product.md
+  - project_euler/_posts/2016-05-10-036---Double-base-palindromes.md
+  - project_euler/_posts/2018-06-01-125---Palindromic-sums.md
 ---
 > If we take 47, reverse and add, 47 + 74 = 121, which is palindromic.
 > 

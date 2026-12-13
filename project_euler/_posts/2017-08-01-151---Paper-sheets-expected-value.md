@@ -4,6 +4,10 @@ title: "#151 - Paper sheets of standard sizes: an expected-value problem"
 date: 2017-08-01 10:02
 number: 151
 tags: [50_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-07-28-115---Counting-block-combinations-II.md
+  - project_euler/_posts/2017-07-27-114---Counting-block-combinations-I.md
+  - project_euler/_posts/2017-06-25-084---Monopoly-odds.md
 ---
 > A printing shop runs 16 batches (jobs) every week and each batch requires a sheet of special colour-proofing paper of size A5.
 >

@@ -4,6 +4,10 @@ title: "#84 - Monopoly odds"
 date: 2017-06-25, 08:44
 number: 84
 tags: [35_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-07-06-121---Disc-game-prize-fund.md
+  - project_euler/_posts/2017-06-18-054---Poker-hands.md
+  - project_euler/_posts/2017-08-01-151---Paper-sheets-expected-value.md
 ---
 > In the game, *Monopoly*, the standard board is set up in the following way:
 > 

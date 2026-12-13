@@ -4,6 +4,10 @@ title: "#100 - Arranged probability"
 date: 2017-08-18 01:05
 number: 100
 tags: [30_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-07-06-121---Disc-game-prize-fund.md
+  - project_euler/_posts/2017-08-25-205---Dice-game.md
+  - project_euler/_posts/2017-07-06-102---Triangle-containment.md
 ---
 > If a box contains twenty-one coloured discs, composed of fifteen blue discs and six red discs, and two discs were taken at random, it can be seen that the probability of taking two blue discs $P(BB)=(15/21)\times(14/20)=1/2$.
 > 

@@ -4,6 +4,10 @@ title: "#99 - Largest exponential"
 date: 2017-08-18 01:40
 number: 99
 tags: [10_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-07-27-013---Large-sum.md
+  - project_euler/_posts/2015-07-26-008---Largest-product-in-series.md
+  - project_euler/_posts/2020-05-31-282---The-Ackermann-Function.md
 ---
 > Comparing the two numbres written in index form like $2^{11}$ and $3^7$ is not difficult, as any calculator would confirm that $2^{11}=2048<3^7=2187$.
 > 

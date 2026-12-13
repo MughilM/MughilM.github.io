@@ -4,6 +4,10 @@ title: "#6 - Sum square difference"
 date: 2015-07-23 19:23
 number: 6
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-08-14-023---Non-abundant-sums.md
+  - project_euler/_posts/2015-07-15-001---Multiples-of-3-and-5.md
+  - project_euler/_posts/2015-08-07-016--Power-digit-sum.md
 ---
 > The sum of the squares of the first ten natural numbers is,
 >

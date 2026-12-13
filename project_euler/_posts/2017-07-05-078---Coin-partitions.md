@@ -4,6 +4,10 @@ title: "#78 - Coin partitions"
 date: 2017-07-05 14:32
 number: 78
 tags: [30_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2016-05-07-031---Coin-sums.md
+  - project_euler/_posts/2017-06-21-076---Counting-summations.md
+  - project_euler/_posts/2017-07-28-115---Counting-block-combinations-II.md
 ---
 > Let $p(n)$ represent the number of different ways in which $n$ coins can be separated into piles. for example, five coins can be separated into piles in exactly seven different ways, so $p(5)=7$.
 > 

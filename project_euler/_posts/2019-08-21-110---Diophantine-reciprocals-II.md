@@ -4,6 +4,10 @@ title: "#110 - Diophantine reciprocals II"
 date: 2019-08-21 15:17
 number: 110
 tags: [40_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-08-20-108---Diophantine-reciprocals-I.md
+  - project_euler/_posts/2019-06-12-124---Ordered-radicals.md
+  - project_euler/_posts/2019-08-14-070---Totient-permutation.md
 ---
 > In the following equation, $x$, $y$, and $n$ are positive integers.
 > 

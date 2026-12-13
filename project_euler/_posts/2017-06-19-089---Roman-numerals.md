@@ -4,6 +4,10 @@ title: "#89 - Roman numerals"
 date: 2017-06-19 14:07
 number: 89
 tags: [20_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-08-14-023---Non-abundant-sums.md
+  - project_euler/_posts/2015-07-27-012---Highly-divisible-triangular-number.md
+  - project_euler/_posts/2015-08-07-017---Number-letter-counts.md
 ---
 > For a number written in Roman numerals to be considered valid there are basic rules which must be followed. Even though the rules allow some numbers to be expressed in more than one way there is always a "best" way of writing a particular number.
 > 

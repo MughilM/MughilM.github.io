@@ -4,6 +4,10 @@ title: "#53 - Combinatoric selections"
 date: 2016-06-17 14:11
 number: 53
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2016-05-17-039---Integer-right-triangles.md
+  - project_euler/_posts/2017-07-27-114---Counting-block-combinations-I.md
+  - project_euler/_posts/2015-08-07-018---Maximum-path-sum-I.md
 ---
 > There are exactly ten ways of selecting three from five, 12345:
 > 

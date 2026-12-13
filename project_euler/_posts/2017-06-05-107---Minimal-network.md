@@ -4,6 +4,10 @@ title: "#107 - Minimal network"
 date: 2017-06-05 10:20
 number: 107
 tags: [35_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-01-19-083---Path-sum-four-ways.md
+  - project_euler/_posts/2015-08-07-015---Lattice-paths.md
+  - project_euler/_posts/2021-03-18-345---Matrix-Sum.md
 ---
 > The following undirected network consists of seven vertices and twelve edges with a total weight of 243.
 > 

@@ -4,6 +4,10 @@ title: "#124 - Ordered radicals"
 date: 2019-06-12 18:45
 number: 124
 tags: [25_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-01-31-047---Distinct-prime-factors.md
+  - project_euler/_posts/2019-08-21-110---Diophantine-reciprocals-II.md
+  - project_euler/_posts/2019-08-14-070---Totient-permutation.md
 ---
 > The radical of $n$, $\text{rad}(n)$, is the product of the distinct prime factors of $n$. For example, $504=2^3\times3^2\times7$, so $\text{rad}(504)=2\times3\times7=42$.
 >

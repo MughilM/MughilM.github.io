@@ -4,6 +4,10 @@ title: "#19 - Counting Sundays"
 date: 2015-08-07 20:49
 number: 19
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-08-01-151---Paper-sheets-expected-value.md
+  - project_euler/_posts/2017-06-19-089---Roman-numerals.md
+  - project_euler/_posts/2017-06-17-050---Consecutive-prime-sum.md
 ---
 > You are given the following information, but you may prefer to do some research for yourself.
 > 

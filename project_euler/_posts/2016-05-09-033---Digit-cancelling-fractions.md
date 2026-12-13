@@ -4,6 +4,10 @@ title: "#33 - Digit cancelling fractions"
 date: 2016-05-09 17:17
 number: 33
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-21-071---Ordered-fractions.md
+  - project_euler/_posts/2017-08-04-072---Counting-fractions.md
+  - project_euler/_posts/2016-05-06-026---Reciprocal-cycles.md
 ---
 > The fraction $\frac{49}{98}$ is a curious fraction, as an inexperienced mathematician in attempting to simplify it may incorrectly believe that $\frac{49}{98} = \frac{4}{8}$, which is correct, is obtained by cancelling the 9s.
 > 

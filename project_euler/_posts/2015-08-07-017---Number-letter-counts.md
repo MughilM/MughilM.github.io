@@ -4,6 +4,10 @@ title: "#17 - Number letter counts"
 date: 2015-08-07 20:46
 number: 17
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-18-092---Square-digit-chains.md
+  - project_euler/_posts/2019-02-11-113---Non-bouncy-numbers.md
+  - project_euler/_posts/2016-05-07-030---Digit-fifth-powers.md
 ---
 > If the numbers 1 to 5 are written out in words: one, two, three, four, five, then there are 3 + 3 + 5 + 4 + 4 = 19 letters used in total.
 > 

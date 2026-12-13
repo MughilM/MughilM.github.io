@@ -4,6 +4,10 @@ title: "#173 - Using up to one million tiles how many different 'hollow' square 
 date: 2020-01-02 12:47
 number: 173
 tags: [30_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-06-23-139---Pythagorean-tiles.md
+  - project_euler/_posts/2017-07-28-117---Red-green-and-blue-tiles.md
+  - project_euler/_posts/2019-03-24-206---Concealed-square.md
 ---
 
 > We shall define a square lamina to be a square outline with a square "hole" so that the shape possesses vertical and horizontal symmetry. For example,  using exactly thiry-two square tiles we can form two different square lamina.

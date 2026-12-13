@@ -4,6 +4,10 @@ title: "#67 - Maximum path sum II"
 date: 2017-06-21 09:29
 number: 67
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-08-07-018---Maximum-path-sum-I.md
+  - project_euler/_posts/2019-01-19-083---Path-sum-four-ways.md
+  - project_euler/_posts/2015-08-07-015---Lattice-paths.md
 ---
 > By starting at the top of the triangle below and moving to adjacent numbers on the row below, the maximum total from top to bottom is 23.
 > 

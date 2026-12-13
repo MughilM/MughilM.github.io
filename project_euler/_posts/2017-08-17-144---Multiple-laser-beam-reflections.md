@@ -4,6 +4,10 @@ title: "#144 - Investigating multiple reflections of a laser beam"
 date: 2017-08-17 03:38
 number: 144
 tags: [50_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-01-19-083---Path-sum-four-ways.md
+  - project_euler/_posts/2017-07-06-102---Triangle-containment.md
+  - wildfires/_posts/2020-05-17-wildfire-regression.md
 ---
 > In laser physics, a "white cell" is a mirror system that acts as a delay line for the laser beam. The beam enters the cell, bounces around on the mirrors, and eventually works its way back out.
 >

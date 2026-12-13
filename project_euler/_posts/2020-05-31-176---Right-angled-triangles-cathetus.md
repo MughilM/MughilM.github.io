@@ -4,6 +4,10 @@ title: "#176 - Right-angled triangles that share a cathetus"
 date: 2020-05-31 19:59
 number: 176
 tags: [70_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-06-10-086---Cuboid-route.md
+  - project_euler/_posts/2018-06-03-075---Singular-integer-right-triangles.md
+  - project_euler/_posts/2020-04-05-138---Special-isosceles-triangles.md
 ---
 > The four right-angled triangles with sides (9, 12, 15), (12, 16, 20), (5, 12, 13) and (12, 35, 37) all have one of the shorter sides (catheti) equal to 12. It can be shown that no other integer sided right-angled triangle exists with one of the catheti equal to 12.
 > 

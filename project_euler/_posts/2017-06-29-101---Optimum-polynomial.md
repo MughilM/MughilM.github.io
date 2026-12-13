@@ -4,6 +4,10 @@ title: "#101 - Optimum polynomial"
 date: 2017-06-29 16:59
 number: 101
 tags: [35_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2021-03-16-235---An-Arithmetic-Geometric-Sequence.md
+  - project_euler/_posts/2015-07-27-014---Longest-Collatz-sequence.md
+  - project_euler/_posts/2017-08-08-225---Tribonacci-non-divisors.md
 ---
 > If we are presented with the first $k$ terms of a sequence it is impossible to say with certainty the value of the next term, as there are infinitely many polynomial functions that can model the sequence.
 >

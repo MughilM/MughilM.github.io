@@ -4,6 +4,10 @@ title: "#8 - Largest product in a series"
 date: 2015-07-26 19:15
 number: 8
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-07-23-004---Largest-palindrome-product.md
+  - project_euler/_posts/2015-08-07-016--Power-digit-sum.md
+  - project_euler/_posts/2017-08-08-063---Powerful-digit-counts.md
 ---
 > The four adjacent digits in the 1000-digit number that have the graetest product are
 >

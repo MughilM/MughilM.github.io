@@ -4,6 +4,10 @@ title: "#46 - Goldbach's other conjecture"
 date: 2017-01-31 19:47
 number: 46
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-07-26-007---10001st-prime.md
+  - project_euler/_posts/2019-08-15-087---Prime-power-triples.md
+  - project_euler/_posts/2016-05-06-027---Quadratic-primes.md
 ---
 > It was proposed by Christian Goldbach that every odd composite number that can be written as the sum of a prime and twice a square.
 > 

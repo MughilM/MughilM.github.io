@@ -4,6 +4,10 @@ title: "#52 - Permuted multiples"
 date: 2017-06-19 15:07
 number: 52
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-18-092---Square-digit-chains.md
+  - project_euler/_posts/2019-02-11-113---Non-bouncy-numbers.md
+  - project_euler/_posts/2017-08-08-063---Powerful-digit-counts.md
 ---
 > It can be seen that the number, 125874, and its double 251748, contain exactly the same digits, but in a different order.
 > 

@@ -4,6 +4,10 @@ title: "#10 - Summation of primes"
 date: 2015-07-26 19:29
 number: 10
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-17-050---Consecutive-prime-sum.md
+  - project_euler/_posts/2018-06-05-077---Prime-summations.md
+  - project_euler/_posts/2015-07-26-007---10001st-prime.md
 ---
 > The sum of the primes below 10 is 2 + 3 + 5 + 7 = 17.
 > 

@@ -4,6 +4,10 @@ title: "#50 - Consecutive prime sum"
 date: 2017-06-17 11:43
 number: 50
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-07-26-010---Summation-of-primes.md
+  - project_euler/_posts/2018-06-05-077---Prime-summations.md
+  - project_euler/_posts/2015-07-26-007---10001st-prime.md
 ---
 > The prime 41, can be written as the sum of six consecutive primes:
 > 

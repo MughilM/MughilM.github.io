@@ -4,6 +4,10 @@ title: "#235 - An Arithmetic Geometric Sequence"
 date: 2021-03-16 15:56
 number: 235
 tags: [40_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-29-101---Optimum-polynomial.md
+  - project_euler/_posts/2020-05-31-282---The-Ackermann-Function.md
+  - project_euler/_posts/2018-05-30-066---Diophantine-equation.md
 ---
 >Given the arithmetic-geometric sequence $u(k) = (900-3k)r^{k-1}$.
 >Let $s(n)=\sum_{k=1}^n u(k)$.

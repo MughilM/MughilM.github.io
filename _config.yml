@@ -199,7 +199,11 @@ giscus:
 
 hydejack:
   # Configure the order of complementary content on blog posts
-  post_addons:         [about, newsletter, related, random, comments]
+  # "random" (the Random Posts section) is switched off: the related posts' third,
+  # further-away pick (scripts/related_posts.py) does its job. To bring it back,
+  # swap the line below for the commented-out one.
+  # post_addons:       [about, newsletter, related, random, comments]
+  post_addons:         [about, newsletter, related, comments]
 
   # Configure the order of complementary content on project pages
   project_addons:      [about, newsletter, other, comments]
@@ -326,6 +330,7 @@ exclude:
   - .sass-cache
   - '*.toml'
   - vendor
+  - scripts
   - Gemfile
   - Gemfile.lock
 include:

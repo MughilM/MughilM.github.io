@@ -4,6 +4,10 @@ title: "#73 - Counting fractions in a range"
 date: 2017-08-04 14:52
 number: 73
 tags: [15_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-21-071---Ordered-fractions.md
+  - project_euler/_posts/2017-08-04-072---Counting-fractions.md
+  - project_euler/_posts/2016-05-09-033---Digit-cancelling-fractions.md
 ---
 > Consider the fraction, $n/d$, where $n$ and $d$ are positive integers. If $n<d$ and $HCF(n,d)=1$, it is called a reduced proper fraction.
 > 

@@ -4,6 +4,10 @@ title: "#115 - Counting block combinations II"
 date: 2017-07-28
 number: 115
 tags: [35_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-07-27-114---Counting-block-combinations-I.md
+  - project_euler/_posts/2017-08-01-151---Paper-sheets-expected-value.md
+  - project_euler/_posts/2016-06-17-053---Combinatoric-selections.md
 ---
 > This is a much more difficult version of [#114 - Counting block combinations I](/blog/project_euler/2017-07-27-114-Counting-block-combinations-I){:.heading.flip-title}
 > {:.note}

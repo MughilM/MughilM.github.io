@@ -4,6 +4,10 @@ title: "#59 - XOR decryption"
 date: 2017-06-20 09:46
 number: 59
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-19-079---Passcode-derivation.md
+  - project_euler/_posts/2017-08-01-158---Exploring-lexicographic-pairs.md
+  - data_science/_posts/2024-02-15-umobilenet.md
 ---
 > Each character on a computer is assigned a unique code and the  preferred standard is ASCII (American Standard Code for Information Interchange). For example, uppercase A = 65, asterisk (\*) = 42, and  lowercase k = 107.
 > 

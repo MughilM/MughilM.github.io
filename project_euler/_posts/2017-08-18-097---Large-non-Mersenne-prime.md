@@ -4,6 +4,10 @@ title: "#97 - Large non-Mersenne prime"
 date: 2017-08-18 01:10
 number: 97
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-07-26-007---10001st-prime.md
+  - project_euler/_posts/2016-05-10-035---Circular-primes.md
+  - project_euler/_posts/2016-05-18-041---Pandigital-prime.md
 ---
 > The first known prime found to exceed one million digits was discovered in 1999, and is a Mersenne prime of the form $2^{6972593}-1$; it contains exactly 2,098,960 digits. Subsequently other Mersenne primes, of the form $2^p-1$, have been found which contain more digits.
 > 

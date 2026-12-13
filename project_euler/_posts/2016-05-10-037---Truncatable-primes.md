@@ -4,6 +4,10 @@ title: "#37 - Truncatable primes"
 date: 2016-05-10 16:39
 number: 37
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2016-05-10-035---Circular-primes.md
+  - project_euler/_posts/2015-07-26-007---10001st-prime.md
+  - project_euler/_posts/2017-08-18-097---Large-non-Mersenne-prime.md
 ---
 > The number 3797 has an interesting property. Being prime itself, it is possible to continuously remove digits from left to right, and remain prime at each stage: 3797, 797, 97, and 7. Similarly we can work from right to left: 3797, 379, 37, 3.
 > 

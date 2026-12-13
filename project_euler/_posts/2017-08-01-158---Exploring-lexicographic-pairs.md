@@ -4,6 +4,10 @@ title: "#158 - Exploring strings for which only one character comes lexicographi
 date: 2017-08-01 15:31
 number: 158
 tags: [55_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-07-13-191---Prize-strings.md
+  - project_euler/_posts/2017-06-20-059---XOR-decryption.md
+  - project_euler/_posts/2015-08-07-017---Number-letter-counts.md
 ---
 > Taking three different letters from the 26 letters of the alphabet, character strings of length three can be formed.
 >

@@ -4,6 +4,10 @@ title: "#138 - Special isosceles triangles"
 date: 2020-04-05 09:15
 number: 138
 tags: [45_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-30-094---Almost-equilateral-triangles.md
+  - project_euler/_posts/2017-07-06-102---Triangle-containment.md
+  - project_euler/_posts/2016-05-17-039---Integer-right-triangles.md
 ---
 > Consider the isosceles triangle with base length, $b=16$, and legs, $L=17$.
 > 

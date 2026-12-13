@@ -4,6 +4,10 @@ title: "#64 - Odd period square roots"
 date: 2017-06-19 10:33
 number: 64
 tags: [20_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-08-04-073---Counting-fractions-in-range.md
+  - project_euler/_posts/2016-05-06-026---Reciprocal-cycles.md
+  - project_euler/_posts/2022-05-15-308---An-Amazing-Prime-generating-Automaton.md
 ---
 > All square roots are periodic when written as continued fractions and can be written in the form:
 > 

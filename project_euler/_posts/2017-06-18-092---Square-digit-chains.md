@@ -4,6 +4,10 @@ title: "#92 - Square digit chains"
 date: 2017-06-18 10:18
 number: 92
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-02-11-113---Non-bouncy-numbers.md
+  - project_euler/_posts/2019-06-01-074---Digit-factorial-chains.md
+  - project_euler/_posts/2017-06-19-052---Permuted-multiples.md
 ---
 > A number chain is created by continuously adding the square of the digits in a number to form a new number until it has been seen before.
 > 

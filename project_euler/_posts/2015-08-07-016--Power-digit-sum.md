@@ -4,6 +4,10 @@ title: "#16 - Power digit sum"
 date: 2015-08-07 20:45
 number: 16
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-08-07-020---Factorial-digit-sum.md
+  - project_euler/_posts/2016-05-07-030---Digit-fifth-powers.md
+  - project_euler/_posts/2015-07-27-013---Large-sum.md
 ---
 > $2^{15} = 32768$ and the sum of its digits is $3 + 2 + 7 + 6 + 8 = 26$.
 > 

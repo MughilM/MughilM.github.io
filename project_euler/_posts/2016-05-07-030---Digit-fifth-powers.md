@@ -4,6 +4,10 @@ title: "#30 - Digit fifth powers"
 date: 2016-05-07 09:15
 number: 30
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-08-07-016--Power-digit-sum.md
+  - project_euler/_posts/2016-05-09-034---Digit-factorials.md
+  - project_euler/_posts/2015-08-14-023---Non-abundant-sums.md
 ---
 > Surprisingly there are only three numbers that can be written as the sum of the fourth powers of their digits:
 > 

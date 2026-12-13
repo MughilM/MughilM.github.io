@@ -4,6 +4,10 @@ title: "#162 - Hexadecimal numbers"
 date: 2019-08-23 15:58
 number: 162
 tags: [45_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2018-05-18-104---Pandigital-Fibonacci-ends.md
+  - project_euler/_posts/2016-05-09-034---Digit-factorials.md
+  - project_euler/_posts/2017-08-08-063---Powerful-digit-counts.md
 ---
 > In the hexadecimal number system numbers are represented using 16 different digits:
 > 

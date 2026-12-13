@@ -4,6 +4,10 @@ title: "#70 - Totient permutation"
 date: 2019-08-14 12:37
 number: 70
 tags: [20_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-21-069---Totient-maximum.md
+  - project_euler/_posts/2019-06-12-124---Ordered-radicals.md
+  - project_euler/_posts/2020-01-02-187---Semiprimes.md
 ---
 > Euler's Totient function, $\phi(n)$ [sometimes called the phi function], is used to determine the number of positive numbers less than or equal to $n$ which are relatively prime to $n$. For example, as 1, 2, 4, 5, 7, and 8, are all less than nine and relatively prime to nine, $\phi(9)=6$. The number 1 is considered to be relatively prime to every positive number, so $\phi(1)=1$.
 >

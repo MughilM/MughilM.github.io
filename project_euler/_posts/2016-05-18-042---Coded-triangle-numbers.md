@@ -4,6 +4,10 @@ title: "#42 - Coded triangle numbers"
 date: 2016-05-18 20:31
 number: 42
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-07-06-102---Triangle-containment.md
+  - project_euler/_posts/2015-08-14-022---Names-scores.md
+  - project_euler/_posts/2017-08-01-158---Exploring-lexicographic-pairs.md
 ---
 > The $n^{\text{th}}$ term of the sequence of triangle numbers is given by, $t_n=\frac{1}{2}n(n+1)$; so the first ten triangle numbers are:
 > 

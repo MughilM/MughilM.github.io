@@ -4,6 +4,10 @@ title: "#113 - Non-bouncy numbers"
 date: 2019-02-11 13:46
 number: 113
 tags: [30_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-02-11-112---Bouncy-numbers.md
+  - project_euler/_posts/2017-06-18-092---Square-digit-chains.md
+  - project_euler/_posts/2017-06-19-052---Permuted-multiples.md
 ---
 > Working from left-to-right if no digit is exceeded by the digit to its left it is called an increasing number; for example, 134468.
 >

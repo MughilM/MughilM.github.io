@@ -16,6 +16,10 @@ accent_color: '#3486eb'
 theme_color: '#3486eb'
 tags: [image segmentation, climate, PyTorch Lightning, Kaggle]
 applause_button: true
+related_posts:  # auto: scripts/related_posts.py
+  - wildfires/_posts/2020-05-19-wildfire-network.md
+  - wildfires/_posts/2020-05-17-wildfire-regression.md
+  - project_euler/_posts/2017-06-20-059---XOR-decryption.md
 ---
 
 This is part 1 in a short series of notebooks that will aim to tackle the Kaggle competition of predicting the presence

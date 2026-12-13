@@ -4,6 +4,10 @@ title: "#112 - Bouncy numbers"
 date: 2019-02-11 12:01
 number: 112
 tags: [15_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-02-11-113---Non-bouncy-numbers.md
+  - project_euler/_posts/2016-05-09-034---Digit-factorials.md
+  - project_euler/_posts/2016-05-10-037---Truncatable-primes.md
 ---
 > Working from left-to-right if no digit is exceeded by the digit to its left it is called an increasing number; for example, 134468.
 >

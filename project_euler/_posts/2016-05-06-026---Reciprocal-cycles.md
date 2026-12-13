@@ -4,6 +4,10 @@ title: "#26 - Reciprocal cycles"
 date: 2016-05-06 13:09
 number: 26
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2016-05-09-033---Digit-cancelling-fractions.md
+  - project_euler/_posts/2017-06-21-071---Ordered-fractions.md
+  - project_euler/_posts/2017-06-19-064---Odd-period-square-roots.md
 ---
 > A unit fraction contains 1 in the numerator. The decimal representation of the unit fractions with denominators 2 to 10 are given:
 > 

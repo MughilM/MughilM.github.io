@@ -4,6 +4,10 @@ title: "#114 - Counting block combinations I"
 date: 2017-07-27 16:35
 number: 114
 tags: [35_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-07-28-117---Red-green-and-blue-tiles.md
+  - project_euler/_posts/2017-07-28-116---Red-green-or-blue-tiles.md
+  - project_euler/_posts/2017-07-28-115---Counting-block-combinations-II.md
 ---
 > A row measuring seven units in length has red blocks with a minimum length of three units placed on it, such that any two red blocks (which are allowed to be different lengths) are separated by at least one grey square. There are exactly seventeen ways of doing this.
 > 

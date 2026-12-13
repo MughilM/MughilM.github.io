@@ -4,6 +4,10 @@ title: "#191 - Prize Strings"
 date: 2019-07-13 19:18
 number: 191
 tags: [35_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-08-01-158---Exploring-lexicographic-pairs.md
+  - project_euler/_posts/2015-07-27-014---Longest-Collatz-sequence.md
+  - project_euler/_posts/2019-08-13-068---Magic-5-gon-ring.md
 ---
 > A particular school offers cash rewards to children with good attendance and punctuality. If they are absent for three consecutive days or late on more than one occasion then they forfeit their prize.
 >

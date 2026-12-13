@@ -4,6 +4,10 @@ title: "#20 - Factorial digit sum"
 date: 2015-08-07 20:51
 number: 20
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-08-07-016--Power-digit-sum.md
+  - project_euler/_posts/2016-05-09-034---Digit-factorials.md
+  - project_euler/_posts/2015-07-27-013---Large-sum.md
 ---
 > $n!$ means $n\times (n-1)\times\cdots\times 3\times 2\times 1$.
 > 

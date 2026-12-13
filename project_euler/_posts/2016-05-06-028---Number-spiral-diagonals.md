@@ -4,6 +4,10 @@ title: "#28 - Number spiral diagonals"
 date: 2016-05-06 22:38
 number: 28
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-20-058---Spiral-primes.md
+  - project_euler/_posts/2015-07-15-001---Multiples-of-3-and-5.md
+  - project_euler/_posts/2015-08-07-018---Maximum-path-sum-I.md
 ---
 > Starting with the number 1 and moving to the right in a clockwise direction a 5 by 5 spiral is formed as follows:
 > 

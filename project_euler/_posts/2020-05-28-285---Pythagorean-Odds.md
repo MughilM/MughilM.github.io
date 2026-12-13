@@ -4,6 +4,10 @@ title: "#285 - Pythagorean Odds"
 date: 2020-05-28 12:53
 number: 285
 tags: [55_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-07-20-233---Lattice-points-on-circle.md
+  - project_euler/_posts/2017-07-06-102---Triangle-containment.md
+  - project_euler/_posts/2019-06-23-139---Pythagorean-tiles.md
 ---
 >Albert chooses a positive integer $k$, then two real numbers $a$, $b$ are randomly chosen in the interval $[0, 1]$ with uniform distribution.
 >The square root of the sum $(k\cdot a + 1)^2 + (k\cdot b + 1)^2$ is then computed and rounded to the nearest integer. If the result is equal to $k$, he scores $k$ points; otherwise he scores nothing.

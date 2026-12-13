@@ -4,6 +4,10 @@ title: "#25 - 1000-digit Fibonacci number"
 date: 2016-05-06
 number: 25
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2024-10-12-230---Fibonacci-Words.md
+  - project_euler/_posts/2015-07-22-002---Even-Fibonacci-numbers.md
+  - project_euler/_posts/2018-05-18-104---Pandigital-Fibonacci-ends.md
 ---
 > The Fibonnaci sequence is defined by the recurrence relation:
 > 

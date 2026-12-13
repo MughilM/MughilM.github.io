@@ -4,6 +4,10 @@ title: "#38 - Pandigital multiples"
 date: 2016-05-16 17:56
 number: 38
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2018-05-18-104---Pandigital-Fibonacci-ends.md
+  - project_euler/_posts/2016-05-18-041---Pandigital-prime.md
+  - project_euler/_posts/2016-05-09-032---Pandigital-products.md
 ---
 > Take the number 192 and multiply it by each of 1, 2, and 3:
 >

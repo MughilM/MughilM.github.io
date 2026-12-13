@@ -4,6 +4,10 @@ title: "#47 - Distinct prime factors"
 date: 2017-01-31 20:00
 number: 47
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2020-01-02-187---Semiprimes.md
+  - project_euler/_posts/2015-07-23-003---Largest-prime-factor.md
+  - project_euler/_posts/2019-06-12-124---Ordered-radicals.md
 ---
 > The first two consecutive numbers to have two distinct prime factors are:
 > 

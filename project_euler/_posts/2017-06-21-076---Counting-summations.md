@@ -4,6 +4,10 @@ title: "#76 - Counting summations"
 date: 2017-06-21, 12:35
 number: 76
 tags: [10_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-08-14-023---Non-abundant-sums.md
+  - project_euler/_posts/2015-07-15-001---Multiples-of-3-and-5.md
+  - project_euler/_posts/2018-06-05-077---Prime-summations.md
 ---
 > It is possible to write five as a sum in exactly six different ways:
 > 

@@ -4,6 +4,10 @@ title: "#94 - Almost equilateral triangles"
 date: 2017-06-30 12:58
 number: 94
 tags: [35_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2020-04-05-138---Special-isosceles-triangles.md
+  - project_euler/_posts/2019-06-23-139---Pythagorean-tiles.md
+  - project_euler/_posts/2018-06-03-075---Singular-integer-right-triangles.md
 ---
 > It is easily proved that no equilateral triangle exists with integral length sides and integral area. However, the *almost equilateral triangle* 5-5-6 has an area of 12 square units.
 > 

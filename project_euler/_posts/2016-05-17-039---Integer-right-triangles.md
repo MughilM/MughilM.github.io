@@ -4,6 +4,10 @@ title: "#39 - Integer right triangles"
 date: 2016-05-17 10:50
 number: 39
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-30-094---Almost-equilateral-triangles.md
+  - project_euler/_posts/2019-06-23-139---Pythagorean-tiles.md
+  - project_euler/_posts/2015-07-26-009---Special-Pythagorean-triplet.md
 ---
 > If $p$ is the perimeter of a right angle triangle with integral length sides, $\{a,b,c\}$, there are exactly three solutions for $p = 120$.
 > 

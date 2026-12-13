@@ -4,6 +4,10 @@ title: "#65 - Convergents of $e$"
 date: 2017-06-19 11:11
 number: 65
 tags: [15_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-19-057---Square-root-convergents.md
+  - project_euler/_posts/2016-05-09-033---Digit-cancelling-fractions.md
+  - project_euler/_posts/2017-08-04-073---Counting-fractions-in-range.md
 ---
 > The square root of 2 can be written as an infinite continued fraction.
 > 

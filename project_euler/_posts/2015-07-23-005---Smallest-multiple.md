@@ -4,6 +4,10 @@ title: "#5 - Smallest multiple"
 date: 2015-07-23 12:36
 number: 5
 tags: [05_diff, Analytical solution]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-08-20-108---Diophantine-reciprocals-I.md
+  - project_euler/_posts/2020-01-02-187---Semiprimes.md
+  - project_euler/_posts/2019-06-12-124---Ordered-radicals.md
 ---
 > 2520 is the smallest number that can be divided by each of the numbers by 1 to 10 without any remainder.
 > 

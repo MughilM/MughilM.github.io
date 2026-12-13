@@ -4,6 +4,10 @@ title: "#32 - Pandigital products"
 date: 2016-05-09 16:53
 number: 32
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2016-05-16-038---Pandigital-multiples.md
+  - project_euler/_posts/2016-05-18-041---Pandigital-prime.md
+  - project_euler/_posts/2016-05-20-043---Sub-string-divisibility.md
 ---
 > We shall say that an $n$-digit number is pandigital if it makes use of all the digits 1 to $n$ exactly once; for example, the 5-digit number, 15234, is 1 through 5 pandigital.
 > 

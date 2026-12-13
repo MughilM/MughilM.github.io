@@ -4,6 +4,10 @@ title: "#69 - Totient maximum"
 date: 2017-06-21 11:37
 number: 69
 tags: [10_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-08-14-070---Totient-permutation.md
+  - project_euler/_posts/2017-07-06-123---Prime-square-remainders.md
+  - project_euler/_posts/2015-07-23-003---Largest-prime-factor.md
 ---
 > Euler's Totient function, $\phi(n)$ [sometimes called the phi function], is used to determine the number of numbers less than $n$ which are relatively prime to $n$. For example, as 1, 2, 4, 5, 7, and 8, are all less than nine and relatively prime to nine, $\phi(9)=6$.
 > 

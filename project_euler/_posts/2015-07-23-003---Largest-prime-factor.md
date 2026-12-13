@@ -4,6 +4,10 @@ title: "#3 - Largest prime factor"
 date: 2015-07-23 11:50
 number: 3
 tags: [05_diff, primes, brute force]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-01-31-047---Distinct-prime-factors.md
+  - project_euler/_posts/2015-07-26-007---10001st-prime.md
+  - project_euler/_posts/2019-06-12-124---Ordered-radicals.md
 ---
 > The prime factors of 13195 are 5, 7, 13, and 29.
 >

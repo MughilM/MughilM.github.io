@@ -4,6 +4,10 @@ title: "#9 - Special Pythagorean triplet"
 date: 2015-07-26 19:24
 number: 9
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2016-05-17-039---Integer-right-triangles.md
+  - project_euler/_posts/2020-04-05-138---Special-isosceles-triangles.md
+  - project_euler/_posts/2017-02-02-049---Prime-permutations.md
 ---
 > A Pythagorean triplet is a set of three natural numbers, $a < b < c$, for which,
 >

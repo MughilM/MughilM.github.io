@@ -4,6 +4,10 @@ title: "#81 - Path sum: two ways"
 date: 2017-06-23 10:24
 number: 81
 tags: [10_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2018-05-27-082---Path-sum-three-ways.md
+  - project_euler/_posts/2019-01-19-083---Path-sum-four-ways.md
+  - project_euler/_posts/2015-08-07-018---Maximum-path-sum-I.md
 ---
 > In the 5 by 5 matrix below, the minimal path sum from the top left to the bottom right, by **only moving to the right and down**, is indicated in bold red and is equal to 2427.
 > 

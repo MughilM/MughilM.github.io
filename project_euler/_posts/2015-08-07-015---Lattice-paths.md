@@ -4,6 +4,10 @@ title: "#15 - Lattice paths"
 date: 2015-08-07 20:44
 number: 15
 tags: [05_diff, Dynamic programming]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-01-19-083---Path-sum-four-ways.md
+  - project_euler/_posts/2015-07-27-011---Largest-product-in-grid.md
+  - project_euler/_posts/2015-08-07-018---Maximum-path-sum-I.md
 ---
 > Starting in the top left corner of a 2 × 2 grid, and only being able to move to the right and down, there are exactly 6 routes to the bottom right corner.
 > 

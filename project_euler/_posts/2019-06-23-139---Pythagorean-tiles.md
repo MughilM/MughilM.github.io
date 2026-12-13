@@ -4,6 +4,10 @@ title: "#139 - Pythagorean tiles"
 date: 2019-06-23 18:54
 number: 139
 tags: [50_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-30-094---Almost-equilateral-triangles.md
+  - project_euler/_posts/2020-01-02-173---Hollow-square-laminae.md
+  - project_euler/_posts/2016-05-17-039---Integer-right-triangles.md
 ---
 > Let $(a,b,c)$ represent the three sides of a right angle triangle with integral length sides. It is possible to place four such triangles together to form a square with length $c$.
 >

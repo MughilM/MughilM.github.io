@@ -4,6 +4,10 @@ title: "#126 - Cuboid layers"
 date: 2019-06-21 09:21
 number: 126
 tags: [55_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-06-10-086---Cuboid-route.md
+  - project_euler/_posts/2020-01-02-173---Hollow-square-laminae.md
+  - project_euler/_posts/2018-05-27-062---Cubic-permutations.md
 ---
 > The minimum number of cubes to cover every visible face on a cuboid measuring 3 × 2 × 1 is twenty-two.
 > 

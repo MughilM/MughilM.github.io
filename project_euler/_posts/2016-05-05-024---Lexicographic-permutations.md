@@ -4,6 +4,10 @@ title: "#24 - Lexicographic permutations"
 date: 2016-05-05 11:41
 number: 24
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2018-05-27-062---Cubic-permutations.md
+  - project_euler/_posts/2017-06-18-092---Square-digit-chains.md
+  - project_euler/_posts/2017-06-19-055---Lychrel-numbers.md
 ---
 > A permutation is an ordered arrangement of objects. For example, 3124 is one possible permutation of the digits 1, 2, 3, and 4. If all the permutations are listed numerically or alphabetically, we call it lexicographic order. The lexicographic permutations of 0, 1 and 2 are:
 > 

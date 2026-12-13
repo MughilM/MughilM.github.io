@@ -4,6 +4,10 @@ title: "#77 - Prime summations"
 date: 2018-06-05 12:18
 number: 77
 tags: [25_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-07-26-010---Summation-of-primes.md
+  - project_euler/_posts/2019-08-15-087---Prime-power-triples.md
+  - project_euler/_posts/2017-06-21-076---Counting-summations.md
 ---
 > It is possible to write ten as the sum of primes in exactly five different ways:
 >

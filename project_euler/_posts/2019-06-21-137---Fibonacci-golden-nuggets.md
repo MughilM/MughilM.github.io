@@ -4,6 +4,10 @@ title: "#137 - Fibonacci golden nuggets"
 date: 2019-06-21 14:19
 number: 137
 tags: [50_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-06-23-140---Modified-Fibonacci-golden-nuggets.md
+  - project_euler/_posts/2015-07-22-002---Even-Fibonacci-numbers.md
+  - project_euler/_posts/2018-05-18-104---Pandigital-Fibonacci-ends.md
 ---
 > Consider the infinite polynomial series $A_F(x) = xF_1 + x^2F_2 + x^3F_3 + \dots$, where $F_k$ is the $k^{\text{th}}$ term in the Fibonacci sequence: 1, 1, 2, 3, 5, 8, ...; that is, $F_k = F_{k-1} + F_{k-2}$, $F_1=1$ and $F_2=1$.
 >

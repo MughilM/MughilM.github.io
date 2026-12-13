@@ -4,6 +4,10 @@ title: "#21 - Amicable numbers"
 date: 2015-08-13 10:21
 number: 21
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-07-27-012---Highly-divisible-triangular-number.md
+  - project_euler/_posts/2016-05-20-043---Sub-string-divisibility.md
+  - project_euler/_posts/2015-08-14-023---Non-abundant-sums.md
 ---
 > Let $d(n)$ be defined as the sum of proper divisors of $n$ (numbers less than $n$ which divide evenly into $n$).
 > If $d(a) = b$ and $d(b) = a$, where $a\neq b$, then $a$ and $b$ are an amicable pair and each of $a$ and $b$ are called amicable numbers.

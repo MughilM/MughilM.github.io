@@ -4,6 +4,10 @@ title: "#35 - Circular primes"
 date: 2016-05-10 11:34
 number: 35
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-07-26-007---10001st-prime.md
+  - project_euler/_posts/2016-05-10-037---Truncatable-primes.md
+  - project_euler/_posts/2019-08-15-087---Prime-power-triples.md
 ---
 > The number, 197, is called a circular prime because all rotations of the digits: 197, 971, 719, are themselves prime.
 > 

@@ -4,6 +4,10 @@ title: "#140 - Modified Fibonacci golden nuggets"
 date: 2019-06-23 16:06
 number: 140
 tags: [55_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-06-21-137---Fibonacci-golden-nuggets.md
+  - project_euler/_posts/2015-07-22-002---Even-Fibonacci-numbers.md
+  - project_euler/_posts/2018-05-18-104---Pandigital-Fibonacci-ends.md
 ---
 > Consider the infinite polynomial series $A_G(x) = xG_1+x^2G_2+x^3G_3+\cdots$, where $G_k$ is the $k$th term of the second order recurrence relation $G_k=G_{k-1}+G_{k-2}$, $G_1=1$ and $G_2=4$; that is, $1,4,5,9,14,23, \dots$.
 >

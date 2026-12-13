@@ -4,6 +4,10 @@ title: "#75 - Singular integer right triangles"
 date: 2018-06-03 16:16
 number: 75
 tags: [25_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-30-094---Almost-equilateral-triangles.md
+  - project_euler/_posts/2017-07-06-102---Triangle-containment.md
+  - project_euler/_posts/2020-05-31-176---Right-angled-triangles-cathetus.md
 ---
 > It turns out that 12 cm is the smallest length of wire that can be bent to form an integer sided right angle triangle in exactly one way, but there are many more examples.
 > 

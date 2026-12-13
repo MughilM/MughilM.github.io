@@ -17,6 +17,7 @@ theme_color: '#e25822'
 related_posts:
   - wildfires/_posts/2020-05-15-wildfire-preprocessing.md
   - wildfires/_posts/2020-05-17-wildfire-regression.md
+  - data_science/_posts/2024-02-15-umobilenet.md  # auto
 tags: [geospatial data, neural network, climate]
 ---
 

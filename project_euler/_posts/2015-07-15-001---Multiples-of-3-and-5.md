@@ -4,6 +4,10 @@ title: "#1 - Multiples of 3 and 5"
 date: 2015-07-15 17:41:00
 number: 1
 tags: [05_diff, analytical solution, brute force]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-21-076---Counting-summations.md
+  - project_euler/_posts/2015-08-14-023---Non-abundant-sums.md
+  - project_euler/_posts/2015-07-23-006---Sum-square-difference.md
 ---
 > If we list all the natural numbers below 10 that are multiples of 3 or 5, we get 3, 5, 6 and 9. The sum of these multiples is 23.
 > 

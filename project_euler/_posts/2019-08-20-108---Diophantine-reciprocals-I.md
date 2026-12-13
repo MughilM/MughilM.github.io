@@ -4,6 +4,10 @@ title: "#108 - Diophantine reciprocals I"
 date: 2019-08-20 17:36
 number: 108
 tags: [30_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-08-21-110---Diophantine-reciprocals-II.md
+  - project_euler/_posts/2015-07-23-005---Smallest-multiple.md
+  - project_euler/_posts/2020-05-31-176---Right-angled-triangles-cathetus.md
 ---
 > In the following equation $x$, $y$, and $n$ are positive integers.
 > 

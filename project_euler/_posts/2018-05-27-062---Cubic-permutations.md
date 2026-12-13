@@ -4,6 +4,10 @@ title: "#62 - Cubic permutations"
 date: 2018-05-27 15:36
 number: 62
 tags: [15_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2016-05-05-024---Lexicographic-permutations.md
+  - project_euler/_posts/2017-02-02-049---Prime-permutations.md
+  - project_euler/_posts/2017-06-19-052---Permuted-multiples.md
 ---
 > The cube, $41063625 \left(345^3\right)$, can be permuted to produce two other cubes: $56623104 \left(384^3\right)$ and $66430125 \left(405^3\right)$. In fact, 41063625 is the smallest cube which has exactly three permutations of its digits which are also cube.
 > 

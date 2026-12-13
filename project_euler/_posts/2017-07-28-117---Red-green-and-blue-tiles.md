@@ -4,6 +4,10 @@ title: "#117 - Red, green and blue tiles"
 date: 2017-07-28 10:36
 number: 117
 tags: [35_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-07-28-116---Red-green-or-blue-tiles.md
+  - project_euler/_posts/2017-07-27-114---Counting-block-combinations-I.md
+  - project_euler/_posts/2020-01-02-173---Hollow-square-laminae.md
 ---
 > Using a combination of grey square tiles and oblong tiles chosen from: red tiles (measuring two units), green tiles (measuring three tiles), and blue tiles (measuring four tiles), it is possible to tile a row measuring five units in length in exactly fifteen different ways.
 > 

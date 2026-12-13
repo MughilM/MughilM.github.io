@@ -4,6 +4,10 @@ title: "#14 - Longest Collatz sequence"
 date: 2015-07-27 11:07
 number: 14
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-06-01-074---Digit-factorial-chains.md
+  - project_euler/_posts/2016-05-06-029---Distinct-powers.md
+  - project_euler/_posts/2017-06-29-101---Optimum-polynomial.md
 ---
 > The following iterative sequence is defined for the set of positive integers:
 > 

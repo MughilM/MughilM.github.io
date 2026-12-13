@@ -4,6 +4,10 @@ title: "#43 - Sub-string divisibility"
 date: 2016-05-20 10:33
 number: 43
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2016-05-18-041---Pandigital-prime.md
+  - project_euler/_posts/2015-07-27-012---Highly-divisible-triangular-number.md
+  - project_euler/_posts/2016-05-09-032---Pandigital-products.md
 ---
 > The number, 1406357289, is a 0 to 9 pandigital number because it is made up of each of the digits 0 to 9 in some order, but it also has a rather interesting sub-string divisibility property.
 > 

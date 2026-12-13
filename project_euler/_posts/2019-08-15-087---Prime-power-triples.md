@@ -4,6 +4,10 @@ title: "#87 - Prime power triples"
 date: 2019-08-15 10:51
 number: 87
 tags: [20_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-07-26-010---Summation-of-primes.md
+  - project_euler/_posts/2015-07-26-007---10001st-prime.md
+  - project_euler/_posts/2017-07-06-123---Prime-square-remainders.md
 ---
 > The smallest number expressible as  the sum of a prime square, prime cube, and prime fourth is 28. In fact, there are exactly four numbers below fifty that can be expressed in such a way:
 >

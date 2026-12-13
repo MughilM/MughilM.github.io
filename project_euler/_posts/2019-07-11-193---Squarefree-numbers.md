@@ -4,6 +4,10 @@ title: "#193 - Squarefree Numbers"
 date: 2019-07-11 12:47
 number: 193
 tags: [55_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2019-03-24-206---Concealed-square.md
+  - project_euler/_posts/2019-07-20-233---Lattice-points-on-circle.md
+  - project_euler/_posts/2019-08-15-087---Prime-power-triples.md
 ---
 > A positive integer $n$ is called squarefree, if no square of a prime divides $n$, thus 1, 2, 3, 5, 6, 7, 10, 11 are squarefree, but not 4, 8, 9, 12.
 >

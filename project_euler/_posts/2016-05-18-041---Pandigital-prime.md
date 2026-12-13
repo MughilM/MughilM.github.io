@@ -4,6 +4,10 @@ title: "#41 - Pandigital prime"
 date: 2016-05-18 10:26
 number: 41
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2016-05-16-038---Pandigital-multiples.md
+  - project_euler/_posts/2018-05-18-104---Pandigital-Fibonacci-ends.md
+  - project_euler/_posts/2016-05-20-043---Sub-string-divisibility.md
 ---
 > We shall say that an $n$-digit number is pandigital if it makes use of all the digits 1 to $n$ exactly once. For example, 2143 is a 4-digit pandigital and is also prime.
 > 

@@ -4,6 +4,10 @@ title: "#66 - Diophantine equation"
 date: 2018-05-30 14:57
 number: 66
 tags: [25_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2021-03-16-235---An-Arithmetic-Geometric-Sequence.md
+  - project_euler/_posts/2019-08-20-108---Diophantine-reciprocals-I.md
+  - project_euler/_posts/2019-06-10-086---Cuboid-route.md
 ---
 > Consider quadratic Diophantine equations of the form: $x^2-Dy^2=1$.
 > 

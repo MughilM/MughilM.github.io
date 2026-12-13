@@ -4,6 +4,10 @@ title: "#49 - Prime permutations"
 date: 2017-02-02 09:53
 number: 49
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2016-05-05-024---Lexicographic-permutations.md
+  - project_euler/_posts/2018-05-27-062---Cubic-permutations.md
+  - project_euler/_posts/2017-08-08-225---Tribonacci-non-divisors.md
 ---
 > The arithmetic sequence, 1487, 4817, 8147, in which each of the terms increases by 3330, is unusual in two ways: (i) each of the three terms are prime, and, (ii) each of the 4-digit numbers of are permutations of one another.
 > 

@@ -4,6 +4,10 @@ title: "#74 - Digit factorial chains"
 date: 2019-06-01 17:31
 number: 74
 tags: [15_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-18-092---Square-digit-chains.md
+  - project_euler/_posts/2015-07-27-014---Longest-Collatz-sequence.md
+  - project_euler/_posts/2017-06-19-052---Permuted-multiples.md
 ---
 > The number 145 is well known for the property that the sum of the factorial of its digits is equal to 145:
 >

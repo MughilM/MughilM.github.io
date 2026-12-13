@@ -4,6 +4,10 @@ title: "#80 - Square root digital"
 date: 2017-06-21 11:59
 number: 80
 tags: [20_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-08-07-016--Power-digit-sum.md
+  - project_euler/_posts/2017-06-19-056---Powerful-digit-sum.md
+  - project_euler/_posts/2016-05-09-034---Digit-factorials.md
 ---
 > It is well known that if the square root of a natural number is not an integer, then it is irrational. The decimal expansion of such square roots is infinite without any repeating pattern at all.
 > 

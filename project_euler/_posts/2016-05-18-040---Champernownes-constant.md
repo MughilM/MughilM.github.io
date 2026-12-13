@@ -4,6 +4,10 @@ title: "#40 - Champernowne's constant"
 date: 2016-05-18 19:49
 number: 40
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2016-05-09-033---Digit-cancelling-fractions.md
+  - project_euler/_posts/2017-08-04-072---Counting-fractions.md
+  - project_euler/_posts/2016-05-06-026---Reciprocal-cycles.md
 ---
 > An irrational decimal fraction is created by concatenating the positive integers:
 > 

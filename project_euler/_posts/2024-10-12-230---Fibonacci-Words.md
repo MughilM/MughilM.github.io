@@ -4,6 +4,10 @@ title: "#230 - Fibonacci Words"
 date: 2024-10-12 21:13
 number: 230
 tags: [50_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2016-05-06-025---1000-digit-Fibonacci-number.md
+  - project_euler/_posts/2015-07-22-002---Even-Fibonacci-numbers.md
+  - project_euler/_posts/2018-05-18-104---Pandigital-Fibonacci-ends.md
 ---
 
 > For any two strings of digits, $A$ and $B$, we define $F_{A,B}$ to be the sequence $(A,B,AB,BAB,ABBAB,\dots)$ in which each term is the concatenation of the previous two. 

@@ -4,6 +4,10 @@ title: "#82 - Path sum: three ways"
 date: 2018-05-27 09:30
 number: 82
 tags: [20_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-23-081---Path-sum-two-ways.md
+  - project_euler/_posts/2019-01-19-083---Path-sum-four-ways.md
+  - project_euler/_posts/2021-03-18-345---Matrix-Sum.md
 ---
 > This problem is a more challenging version of [#81 - Path sum: two ways](/blog/project_euler/2017-06-23-081-Path-sum-two-ways){:.heading.flip-title}
 > {:.note}

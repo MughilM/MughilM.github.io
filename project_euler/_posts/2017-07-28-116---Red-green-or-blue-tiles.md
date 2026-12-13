@@ -4,6 +4,10 @@ title: "#116 - Red, green or blue tiles"
 date: 2017-07-28 10:20
 number: 116
 tags: [30_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-07-28-117---Red-green-and-blue-tiles.md
+  - project_euler/_posts/2017-07-27-114---Counting-block-combinations-I.md
+  - project_euler/_posts/2020-01-02-173---Hollow-square-laminae.md
 ---
 > A row of five grey square tiles is to have a number of its replaced with coloured oblong tiles chosen from red (length two), green (length three), or blue (length four).
 >

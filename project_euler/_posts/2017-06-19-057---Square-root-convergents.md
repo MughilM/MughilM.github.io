@@ -4,6 +4,10 @@ title: "#57 - Square root convergents"
 date: 2017-06-19 20:11
 number: 57
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-19-065---Convergents-of-e.md
+  - project_euler/_posts/2016-05-09-033---Digit-cancelling-fractions.md
+  - project_euler/_posts/2022-05-15-308---An-Amazing-Prime-generating-Automaton.md
 ---
 > Is it possible to show that the square root of two can be expressed as an infinite continued fraction.
 > 

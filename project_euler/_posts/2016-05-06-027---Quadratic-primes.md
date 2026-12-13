@@ -4,6 +4,10 @@ title: "#27 - Quadratic primes"
 date: 2016-05-06 20:01
 number: 27
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-06-21-069---Totient-maximum.md
+  - project_euler/_posts/2019-08-14-070---Totient-permutation.md
+  - project_euler/_posts/2020-01-02-187---Semiprimes.md
 ---
 > Euler discovered the remarkable quadratic formula:
 > 

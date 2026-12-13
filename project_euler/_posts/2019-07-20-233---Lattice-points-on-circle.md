@@ -4,6 +4,10 @@ title: "#233 - Lattice points on a circle"
 date: 2019-07-20 16:10
 number: 233
 tags: [70_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2020-05-28-285---Pythagorean-Odds.md
+  - project_euler/_posts/2020-05-31-176---Right-angled-triangles-cathetus.md
+  - project_euler/_posts/2019-08-20-108---Diophantine-reciprocals-I.md
 ---
 > Let $f(N)$ be the number of points with integer coordinates that are on a circle passing through $(0,0),(N,0),(0,N)$, and $(N,N)$.
 > 

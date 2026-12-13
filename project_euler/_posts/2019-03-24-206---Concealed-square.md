@@ -4,6 +4,10 @@ title: "#206 - Concealed Square"
 date: 2019-03-24 11:17
 number: 206
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2020-01-02-173---Hollow-square-laminae.md
+  - project_euler/_posts/2019-07-11-193---Squarefree-numbers.md
+  - project_euler/_posts/2017-06-21-080---Square-root-digital.md
 ---
 > Find the unique positive integer whose square has the form 1\_2\_3\_4\_5\_6\_7\_8\_9\_0, where each "\_" is a single digit.
 {:.lead}

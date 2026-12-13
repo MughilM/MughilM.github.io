@@ -4,6 +4,10 @@ title: "#63 - Powerful digit counts"
 date: 2017-08-08 12:09
 number: 63
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2016-05-09-034---Digit-factorials.md
+  - project_euler/_posts/2015-08-07-016--Power-digit-sum.md
+  - project_euler/_posts/2019-02-11-113---Non-bouncy-numbers.md
 ---
 > The 5-digit number, $16807=7^5$, is also a fifth power. Similarly, the 9-digit number, $134\,217\,728=8^9$, is a ninth power.
 > 

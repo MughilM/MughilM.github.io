@@ -4,6 +4,10 @@ title: "#58 - Spiral primes"
 date: 2017-06-20 09:10
 number: 58
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2016-05-06-028---Number-spiral-diagonals.md
+  - project_euler/_posts/2020-01-02-173---Hollow-square-laminae.md
+  - project_euler/_posts/2018-06-03-075---Singular-integer-right-triangles.md
 ---
 > Starting with 1 and spiral anticlockwise in the following way, a square spiral with side length 7 is formed.
 > 

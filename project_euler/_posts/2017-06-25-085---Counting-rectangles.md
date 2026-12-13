@@ -4,6 +4,10 @@ title: "#85 - Counting rectangles"
 date: 2017-06-25 08:54
 number: 85
 tags: [15_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-07-27-011---Largest-product-in-grid.md
+  - project_euler/_posts/2019-06-23-139---Pythagorean-tiles.md
+  - project_euler/_posts/2017-07-27-114---Counting-block-combinations-I.md
 ---
 > By counting carefully it can be seen that a rectangular grid measuring 3 by 2 contains eighteen rectangles:
 > 

@@ -4,6 +4,10 @@ title: "#36 - Double-base palindromes"
 date: 2016-05-10 11:56
 number: 36
 tags: [05_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2015-07-23-004---Largest-palindrome-product.md
+  - project_euler/_posts/2017-06-19-055---Lychrel-numbers.md
+  - project_euler/_posts/2018-06-01-125---Palindromic-sums.md
 ---
 > The decimal number, $585=1001001001_2$ (binary), is palindromic in both bases.
 > 

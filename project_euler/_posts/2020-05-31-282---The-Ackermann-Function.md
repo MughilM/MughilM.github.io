@@ -4,6 +4,10 @@ title: "#282 - The Ackermann Function"
 date: 2020-05-31 13:00
 number: 282
 tags: [70_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2021-03-16-235---An-Arithmetic-Geometric-Sequence.md
+  - project_euler/_posts/2019-08-21-110---Diophantine-reciprocals-II.md
+  - project_euler/_posts/2017-02-02-048---Self-powers.md
 ---
 > For non-negative integers $m$, $n$, the Ackermann function $A(m, n)$ is defined as follows:
 >

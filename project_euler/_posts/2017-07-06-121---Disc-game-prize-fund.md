@@ -4,6 +4,10 @@ title: "#121 - Disc game prize fund"
 date: 2017-07-06 10:16
 number: 121
 tags: [35_diff]
+related_posts:  # auto: scripts/related_posts.py
+  - project_euler/_posts/2017-08-18-100--Arranged-probability.md
+  - project_euler/_posts/2017-08-25-205---Dice-game.md
+  - project_euler/_posts/2017-06-25-084---Monopoly-odds.md
 ---
 > A bag contains one red disc and one blue disc. In a game of chance a player takes a disc at random and its colour is noted. After each turn the disc is returned to the bag, an extra red disc is added, and another disc is taken at random.
 >
