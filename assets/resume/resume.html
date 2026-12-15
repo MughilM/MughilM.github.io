@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mughilan Muthupari · Resume</title>
+<meta name="author" content="Mughilan Muthupari">
+<meta name="description" content="Data scientist with more than 7 years of experience in machine learning and MLOps in the fintech, biotech, and climate domains.">
+<meta name="keywords" content="data science, machine learning, MLOps, NLP, image recognition">
+<meta name="generator" content="Kami">
+<style>
+  @page {
+    size: Letter;
+    margin: 11mm 13mm 11mm 13mm;
+    background: #f5f4ed;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --parchment: #f5f4ed;
+    --ivory:     #faf9f5;
+    --border:    #e8e6dc;
+    --border-soft: #e5e3d8;
+    --near-black: #141413;
+    --dark-warm: #3d3d3a;
+    --olive:     #504e49;
+    --stone:     #6b6a64;
+    --brand:     #1B365D;
+
+    --serif: Charter, Georgia, Palatino, "Times New Roman", serif;
+    --sans: var(--serif);
+  }
+
+  html, body { background: var(--parchment); }
+
+  @media screen {
+    body { max-width: 216mm; margin: 0 auto; padding: 11mm 13mm; }
+  }
+
+  body {
+    color: var(--near-black);
+    font-family: var(--serif);
+    font-size: 9.2pt;
+    line-height: 1.4;
+    widows: 3;
+    orphans: 3;
+  }
+
+  a { color: var(--brand); text-decoration: none; }
+
+  /* HEADER */
+  .header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 3.6mm;
+    padding-bottom: 2.4mm;
+    border-bottom: 0.6pt solid var(--border);
+  }
+  .name {
+    font-size: 26pt;
+    font-weight: 500;
+    letter-spacing: -0.2pt;
+    line-height: 1;
+    white-space: nowrap;
+  }
+  .contact {
+    text-align: right;
+    font-size: 9pt;
+    color: var(--stone);
+    line-height: 1.55;
+  }
+  .contact a { color: var(--dark-warm); }
+  .contact .sep { color: var(--stone); margin: 0 0.4em; }
+
+  /* SECTION TITLE */
+  .section-title {
+    font-size: 13pt;
+    font-weight: 500;
+    color: var(--near-black);
+    border-bottom: 0.5pt solid var(--border);
+    padding: 0 0 1mm 0;
+    margin: 3.0mm 0 1.6mm 0;
+    break-after: avoid;
+  }
+  section:first-of-type .section-title { margin-top: 0; }
+
+  .hl { color: var(--brand); }
+
+  /* PROFILE */
+  .profile { font-size: 9.2pt; line-height: 1.45; }
+
+  /* BULLETS */
+  ul.bullets { list-style: none; }
+  ul.bullets li {
+    position: relative;
+    padding-left: 4mm;
+    margin: 0.3mm 0;
+    line-height: 1.38;
+  }
+  ul.bullets li::before {
+    content: "–";
+    position: absolute;
+    left: 0;
+    color: var(--stone);
+  }
+  .label { color: var(--brand); font-weight: 500; }
+
+  /* SKILLS */
+  .skill-row {
+    display: flex; gap: 3mm; padding: 0.9mm 0;
+    border-bottom: 0.3pt dotted var(--border);
+    align-items: baseline;
+  }
+  .skill-row:last-of-type { border-bottom: none; }
+  .skill-label {
+    font-size: 9pt; font-weight: 500;
+    color: var(--brand); letter-spacing: 0.5pt;
+    text-transform: uppercase;
+    width: 50mm; flex-shrink: 0;
+    line-height: 1.35;
+  }
+  .skill-body { font-size: 9.2pt; line-height: 1.45; flex: 1; }
+
+  /* EDUCATION */
+  .edu-row {
+    display: flex; justify-content: space-between;
+    align-items: baseline; padding: 0.7mm 0;
+    gap: 4mm;
+  }
+  .edu-row .degree { font-size: 10.5pt; font-weight: 500; }
+  .edu-row .school { color: var(--olive); font-size: 9.4pt; }
+  .edu-row .date {
+    color: var(--stone); font-size: 9pt;
+    font-variant-numeric: tabular-nums; white-space: nowrap;
+  }
+
+  /* ROLES */
+  .role { padding: 1.2mm 0 1mm; break-inside: avoid; }
+  .role-head {
+    display: flex; justify-content: space-between;
+    align-items: baseline; gap: 4mm;
+    margin-bottom: 0.3mm;
+  }
+  .role-title { font-size: 10.5pt; font-weight: 500; }
+  .role-org { color: var(--olive); font-size: 9.4pt; }
+  .role-date {
+    color: var(--stone); font-size: 9pt;
+    font-variant-numeric: tabular-nums; white-space: nowrap;
+  }
+
+  /* PUBLICATIONS / PROJECTS */
+  .project { padding: 1.2mm 0 1mm; break-inside: avoid; }
+  .project-title {
+    font-size: 10.5pt; font-weight: 500; line-height: 1.35;
+    margin-bottom: 0.6mm;
+  }
+  .project-title .org { color: var(--olive); font-weight: 400; font-size: 9.4pt; }
+
+  .cert-row {
+    display: flex; justify-content: space-between;
+    align-items: baseline; gap: 4mm; padding: 1.2mm 0;
+  }
+  .cert-row .date { color: var(--stone); font-size: 9pt; white-space: nowrap; }
+
+  .page-break { break-before: page; }
+  .page-break > .section-title { margin-top: 0; }
+</style>
+</head>
+<body>
+
+<!-- ═══════════ PAGE 1 ═══════════ -->
+
+<div class="header">
+  <div class="name">Mughilan Muthupari</div>
+  <div class="contact">
+    <a href="mailto:mughilan.muthupari@gmail.com">mughilan.muthupari@gmail.com</a><span class="sep">·</span>240-779-6852
+    <br>
+    <a href="https://www.linkedin.com/in/mughil-pari/">www.linkedin.com/in/mughil-pari/</a><span class="sep">·</span><a href="https://www.github.com/MughilM">www.github.com/MughilM</a>
+  </div>
+</div>
+
+<section>
+  <div class="section-title">Profile</div>
+  <p class="profile">
+    I am a <span class="hl">data scientist</span> with more than 7 years of experience in machine learning and MLOps in the fintech, biotech, and climate domains, with specialized experience in natural language processing and image recognition. I am looking to be a senior data scientist as the next step of my career. I can bring my AI/ML expertise to your company and implement new AI workflows in your company’s products and further your goals.
+  </p>
+</section>
+
+<section>
+  <div class="section-title">Summary</div>
+  <ul class="bullets">
+    <li>Expert in many machine learning models and concepts, including NLP, image recognition, and time series</li>
+    <li>Built products following full SDLC and agile methodologies, including Jira for issue tracking</li>
+    <li>Extensive experience in designing and implementing in cloud platforms, including AWS and Google Cloud Platform (GCP)</li>
+    <li>4+ years of work experience in DevOps and MLOps to monitor model training and post deployment metrics</li>
+    <li>Extensive A/B testing against real users, and training models to detect violating content</li>
+  </ul>
+</section>
+
+<section>
+  <div class="section-title">Skills</div>
+  <div class="skill-row">
+    <div class="skill-label">ML technologies</div>
+    <div class="skill-body">PyTorch (incl. PyTorch Lightning), Tensorflow 2.x, numpy, pandas, <span style="white-space:nowrap">scikit-learn</span>, Jupyter</div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-label">Specializations and Interests</div>
+    <div class="skill-body">NLP, LLMs, image recognition and segmentation (UNet), reinforcement learning, model interpretability</div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-label">MLOps experience</div>
+    <div class="skill-body">MLFlow, Weights and Biases, AWS Sagemaker, Apache Spark, Jenkins, Github Actions</div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-label">Programming Languages</div>
+    <div class="skill-body"><span class="hl">Python</span>, R, SQL, Java</div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-label">Cloud Platforms</div>
+    <div class="skill-body">AWS, Google Cloud Platform</div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Education</div>
+  <div class="edu-row">
+    <div><span class="degree">M.S / Data Science</span><span class="school"> · Columbia University / New York, NY</span></div>
+    <div class="date">Sep 2019 – Dec 2020</div>
+  </div>
+  <div class="edu-row">
+    <div><span class="degree">B.S / Computer Science &amp; Statistics</span><span class="school"> · University of Maryland – Gemstone Honors / College Park, MD</span></div>
+    <div class="date">Aug 2015 – Dec 2018</div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Work Experience</div>
+
+  <div class="role">
+    <div class="role-head">
+      <div><span class="role-title">Machine Learning Engineer</span><span class="role-org"> · Meta / New York, NY</span></div>
+      <div class="role-date">Apr 2024 – Present</div>
+    </div>
+    <ul class="bullets">
+      <li>Part of the Central Youth Ranking (CYR) team, reducing prevalence for teens across Facebook, Instagram, and Threads</li>
+      <li>Shipped many teen enforcements on Facebook</li>
+      <li>Removed thousands of violating and non-recommendable posts and comments with bullying, sexual, and violent connotations</li>
+      <li>Individual launches cut teen prevalence by 10–20% in new and existing prevalence definitions; team efforts total 70–80%</li>
+    </ul>
+  </div>
+
+  <div class="role">
+    <div class="role-head">
+      <div><span class="role-title">Data Scientist II</span><span class="role-org"> · Battelle / Columbus, OH</span></div>
+      <div class="role-date">Mar 2022 – Apr 2024</div>
+    </div>
+    <ul class="bullets">
+      <li>Designed a CV model to examine biological pathways in corn using large images, and evaluated SOTA CV models with MLFlow</li>
+      <li>Led analysis of employee data for workplace shocks as Model Lead</li>
+      <li>Modeled evolving bioplumes using anomaly detection (PyG) with graph neural nets and MLPs to detect changes in smoke concentration</li>
+      <li><span class="label">Technologies:</span> Python, Java, PyTorch, MLFlow, convolutional neural network (CNN), ViT, graph neural network (GNN), <span style="white-space:nowrap">scikit-learn</span></li>
+    </ul>
+  </div>
+
+  <div class="role">
+    <div class="role-head">
+      <div><span class="role-title">Machine Learning Engineer/Developer</span><span class="role-org"> · FINRA / Rockville, MD</span></div>
+      <div class="role-date">May 2019 – Mar 2022</div>
+    </div>
+    <ul class="bullets">
+      <li>Presented and visualized results of explainability techniques for risk predictions to business stakeholders as team lead</li>
+      <li>Developed and maintained a risk advert ML system in EC2 and Sagemaker using CNNs and transformers</li>
+      <li>Integrated data pipelines and storage in S3 using Apache Spark to support model training data versioning</li>
+      <li>Performed abstractive document summarization of long PDFs using BERT LLM from Huggingface and Amazon Textract</li>
+      <li><span class="label">Technologies:</span> Python, Java, PyTorch, AWS EC2, Sagemaker, BERT, LongFormer, CNN, LIME, Shap, Spark, Agile, Git, <span style="white-space:nowrap">scikit-learn</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═══════════ PAGE 2 ═══════════ -->
+
+<section>
+  <div class="section-title">Internships</div>
+
+  <div class="role">
+    <div class="role-head">
+      <div class="role-title">Moody’s Investors Service<span class="role-org"> · New York, NY</span></div>
+      <div class="role-date">Jun 2020 – Aug 2020</div>
+    </div>
+    <ul class="bullets">
+      <li>Optimized labels in a weak supervision NER task by generating refined annotation labels, reducing labor costs by <span class="hl">70%</span></li>
+      <li>Devised heuristic labeling functions using Snorkel to reduce burden on human labelers</li>
+      <li><span class="label">Technologies:</span> Python, NLP, NER, Snorkel</li>
+    </ul>
+  </div>
+
+  <div class="role">
+    <div class="role-head">
+      <div class="role-title">FINRA<span class="role-org"> · Rockville, MD</span></div>
+      <div class="role-date">May 2018 – Aug 2018</div>
+    </div>
+    <ul class="bullets">
+      <li>Predicted complaint types of disclosures, and classified enforcement documents using CNNs and LSTMs.</li>
+      <li>Models were built using both TensorFlow and PyTorch</li>
+    </ul>
+  </div>
+
+  <div class="role">
+    <div class="role-head">
+      <div class="role-title">NASA Center for Climate Simulations<span class="role-org"> · Greenbelt, MD</span></div>
+      <div class="role-date">Jun 2017 – Aug 2017</div>
+    </div>
+    <ul class="bullets">
+      <li>Assessed the Advanced Data Analytics Platform (ADAPT) to examine historic daily temperature cycle and other statistical calculations</li>
+      <li>Compared calculations across different systems to detect discrepancies and presented findings</li>
+      <li><span class="label">Technologies:</span> Python, Jupyter, pandas, numpy</li>
+    </ul>
+  </div>
+
+  <div class="role">
+    <div class="role-head">
+      <div class="role-title">FINRA<span class="role-org"> · Rockville, MD</span></div>
+      <div class="role-date">May 2016 – Aug 2016</div>
+    </div>
+    <ul class="bullets">
+      <li>Modeled time series trading data from the BATS exchange using Java with the goal of analyzing possible patterns in actual trading data</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Publications and Other Projects</div>
+
+  <div class="project">
+    <div class="project-title">Where's the Learning in Representation Learning for Compositional Semantics and the Case of Thematic Fit <span class="org">– Columbia University</span></div>
+    <ul class="bullets">
+      <li>Improved sentence word structure through thematic fit by utilizing roles and words using <span class="hl">TensorFlow</span>.</li>
+      <li>Measured effectiveness of various word embeddings (XLNet, FastText, Glove) and network structural changes on performance and evaluation using Google Cloud Platform (GCP) systems</li>
+      <li>Enhanced legacy codebase to improve preprocessing performance and pipeline efficiency</li>
+      <li>Continued research after graduation resulted in paper published at the Conference on Empirical Methods in Natural Language Processing (EMNLP) Blackbox and ready on arXiv: <a href="https://arxiv.org/abs/2208.04749">https://arxiv.org/abs/2208.04749</a></li>
+      <li>Repository is at <a href="https://github.com/MughilM/RW-Eng-v3-src">https://github.com/MughilM/RW-Eng-v3-src</a></li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <div class="project-title">Wildfire Incidence using Spatial Logistic Regression <span class="org">– Columbia University</span></div>
+    <ul class="bullets">
+      <li>Forecasted wildfire incidences across the United States using historic wildfire incidence, weather, and land use data.</li>
+      <li>Logistic regression was used to determine the probability of a wildfire occurring in a specific 5-minute resolution cell (~6 miles) using past climate data, and nearby wildfire incidences and land use data up to 30 miles away.</li>
+      <li>Performance was shown to be <span class="hl">~15%</span> better than null accuracy.</li>
+      <li>Notebooks and final report is at <a href="https://github.com/MughilM/AcaDS/tree/main/INAF6506/Final%20project">my AcaDS repo under INAF6506/Final Project/</a></li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <div class="project-title">An Immersive Experience: Visualizing Large-scale Climate Data using Virtual Reality and Infrared Hand-tracking Technology <span class="org">– University of Maryland</span></div>
+    <ul class="bullets">
+      <li>Created a novel climate visualization tool constructed with virtual reality in a team of multi-disciplinary students using <span class="hl">Python and Unreal Engine</span>.</li>
+      <li>Awarded the James M. Wallace Outstanding Gemstone Thesis Award. Available for reading at the Digital Repository at the University Maryland (DRUM): <a href="https://doi.org/10.13016/wgrz-tatt">https://doi.org/10.13016/wgrz-tatt</a></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Certifications and Credentials</div>
+  <div class="cert-row">
+    <div>Python for Financial Analysis and Algorithmic Trading <span class="sep">–</span> <a href="https://www.udemy.com/certificate/UC-YU03S7VX/">Credential</a></div>
+    <div class="date">November 2017</div>
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,138 @@
+{
+  "type": "resume",
+  "lang": "en",
+  "brief": {
+    "audience": "Hiring manager for a senior data scientist or ML engineer role",
+    "job": "Earn an interview by proving ML scope across fintech, biotech, climate, and teen safety at Meta",
+    "template": "resume-en",
+    "formats": [
+      "html",
+      "pdf"
+    ],
+    "page_target": 2,
+    "narrative": "Fintech ML, then science domains, then platform-scale teen safety",
+    "required_facts": [
+      "7+ years",
+      "10–20% teen prevalence cut",
+      "70% labor cost reduction",
+      "~15% over null accuracy",
+      "EMNLP Blackbox paper"
+    ],
+    "required_assets": [],
+    "acceptance_checks": [
+      "two pages",
+      "every fact traceable to assets/resume.pdf or _data/resume.yml",
+      "no invented metrics",
+      "team prevalence result labelled as the team's, not personal"
+    ],
+    "preserve": [],
+    "explicit_deviations": [
+      "Open Source section repurposed as Research & Projects; star slot shows host institution",
+      "Invited talks slot repurposed as Certifications",
+      "GitHub star/follower counts omitted (not in source)",
+      "Years of experience (7+) derived from the May 2019 start date; the source PDF says 6+ (written 2025)"
+    ]
+  },
+  "content": {
+    "name": "Mughilan Muthupari",
+    "title": "Machine Learning Engineer · Data Scientist",
+    "contact": "github.com/MughilM · linkedin.com/in/mughil-pari · mughilan.muthupari@gmail.com · 240-779-6852 · New York, NY",
+    "summary": "Machine Learning Engineer at Meta and data scientist with 7+ years in ML and MLOps across fintech, biotech, climate, and teen safety. Experienced in A/B testing against real users, training models to detect violating content, and text-based classifiers, alongside NLP and image recognition. 4+ years of MLOps on AWS and Google Cloud Platform. Next step: senior data scientist.",
+    "metrics": [
+      {
+        "value": "7+ yrs",
+        "label": "in ML and MLOps"
+      },
+      {
+        "value": "10–20%",
+        "label": "teen prevalence cut"
+      },
+      {
+        "value": "70%",
+        "label": "NER labor cost cut"
+      },
+      {
+        "value": "~15%",
+        "label": "over null accuracy"
+      }
+    ],
+    "timeline": [
+      {
+        "period": "2019",
+        "milestone": "Joined FINRA after two internships to build NLP and CNN risk models."
+      },
+      {
+        "period": "2022",
+        "milestone": "Moved to Battelle, applying computer vision and GNNs to biological data."
+      },
+      {
+        "period": "2024",
+        "milestone": "Joined Meta's youth ranking team to cut violating content seen by teens."
+      }
+    ],
+    "projects": [
+      {
+        "name": "Teen Safety, Central Youth Ranking",
+        "role": "ML Engineer on Meta's Central Youth Ranking (CYR) team, under Risk, in New York since Apr 2024. The team covers Facebook, Instagram, and Threads.",
+        "actions": [
+          "Shipped many teen enforcements on Facebook that remove violating and non-recommendable posts and comments (bullying, sexual, and violent content) from teen viewers.",
+          "Ran extensive A/B tests against real users and trained models to detect violating content."
+        ],
+        "impact": "Own launches cut teen prevalence by 10–20% in both new and existing prevalence definitions, removing thousands of violating posts and comments; team efforts total 70–80%."
+      },
+      {
+        "name": "Biological Imaging & Bioplume Modeling",
+        "role": "Data Scientist II at Battelle (Columbus, OH), Mar 2022 – Apr 2024, and Model Lead on an analysis of employee data for workplace shocks.",
+        "actions": [
+          "Designed a CV model to examine biological pathways in corn from large images.",
+          "Benchmarked SOTA CV models (CNN, ViT) with MLFlow.",
+          "Modeled evolving bioplumes via anomaly detection with GNNs (PyG) and MLPs."
+        ],
+        "impact": "The bioplume models detect changes in smoke concentration; the CV work produced an MLFlow-tracked comparison of state-of-the-art vision models for corn pathway analysis."
+      },
+      {
+        "name": "Risk Advert ML System",
+        "role": "Machine Learning Engineer/Developer at FINRA (Rockville, MD), May 2019 – Mar 2022; team lead for explainability of risk predictions.",
+        "actions": [
+          "Developed and maintained a risk advert ML system on EC2 and Sagemaker using CNNs and transformers (BERT, LongFormer).",
+          "Integrated Apache Spark pipelines with S3 storage.",
+          "Built abstractive summarization of long PDFs with BERT from Huggingface and Amazon Textract."
+        ],
+        "impact": "Model training data became versioned through the S3 pipeline, and visualized LIME and SHAP explanations of risk predictions were presented to business stakeholders."
+      },
+      {
+        "name": "Weak-Supervision NER Labeling",
+        "role": "Summer intern in New York, Jun – Aug 2020, on a weak supervision named-entity recognition (NER) labeling task.",
+        "actions": [
+          "Devised heuristic labeling functions in Snorkel to reduce the burden on human labelers.",
+          "Generated refined annotation labels to optimize the weak supervision labels."
+        ],
+        "impact": "Reduced labor costs by 70%"
+      }
+    ],
+    "public_work": [
+      "Where's the Learning in Representation Learning for Compositional Semantics and the Case of Thematic Fit",
+      "An Immersive Experience: Visualizing Large-scale Climate Data using Virtual Reality and Infrared Hand-tracking Technology",
+      "Python for Financial Analysis and Algorithmic Trading"
+    ],
+    "skills": [
+      "PyTorch (incl. PyTorch Lightning), TensorFlow 2.x, numpy, pandas, scikit-learn, Jupyter",
+      "NLP and LLMs, image segmentation (UNet), reinforcement learning, interpretability",
+      "MLFlow, Weights and Biases, Sagemaker, Spark, Jenkins, GitHub Actions",
+      "AWS (EC2, S3, Sagemaker, Textract) and Google Cloud Platform",
+      "R, SQL, Java; full SDLC, agile, Jira"
+    ],
+    "education": [
+      {
+        "school": "Columbia University",
+        "degree": "M.S. Data Science",
+        "period": "Sep 2019 – Dec 2020"
+      },
+      {
+        "school": "University of Maryland",
+        "degree": "B.S. Computer Science & Statistics",
+        "period": "Aug 2015 – Dec 2018"
+      }
+    ]
+  }
+}

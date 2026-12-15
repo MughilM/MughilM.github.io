@@ -146,6 +146,7 @@ resume:
   keywords:            Keywords
   print:               Print
   download_pdf:        PDF
+  download_html:       HTML
   download_vcf:        vCard
   download_json:       JSON
   icons:

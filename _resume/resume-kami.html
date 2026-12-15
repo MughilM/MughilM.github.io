@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mughilan Muthupari · Resume</title>
+<meta name="author" content="Mughilan Muthupari">
+<meta name="description" content="Machine Learning Engineer at Meta and data scientist with 7+ years in machine learning, MLOps, and teen-safety ranking across fintech, biotech, and climate.">
+<meta name="keywords" content="machine learning, MLOps, NLP, teen safety, data science">
+<meta name="generator" content="Kami">
+<style>
+  @font-face { font-family: "JetBrains Mono"; src: url("../fonts/JetBrainsMono.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+  @font-face { font-family: "JetBrains Mono"; src: url("../fonts/JetBrainsMono.woff2") format("woff2"); font-weight: 500; font-style: normal; }
+
+  @page {
+    size: A4;
+    margin: 11mm 13mm 11mm 13mm;
+    background: #f5f4ed;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --parchment: #f5f4ed;
+    --ivory:     #faf9f5;
+    --border:    #e8e6dc;
+    --border-soft: #e5e3d8;
+    --near-black: #141413;
+    --dark-warm: #3d3d3a;
+    --olive:     #504e49;
+    --stone:     #6b6a64;
+    --brand:     #1B365D;
+    --brand-tint: #EEF2F7;
+
+    --serif: Charter, Georgia,
+             Palatino, "Times New Roman", serif;
+    --sans: var(--serif);
+    --mono:  "JetBrains Mono", "SF Mono", "Fira Code",
+             Consolas, Monaco, monospace;
+  }
+
+  html, body { background: var(--parchment); }
+
+  @media screen {
+    body { max-width: 210mm; margin: 0 auto; padding: 11mm 13mm; }
+  }
+
+  body {
+    color: var(--near-black);
+    font-family: var(--serif);
+    font-size: 9.4pt;
+    line-height: 1.42;
+    letter-spacing: 0;
+    widows: 3;
+    orphans: 3;
+  }
+
+  .serif { font-family: var(--serif); }
+  .mono  { font-family: var(--mono); }
+
+  a { color: var(--brand); text-decoration: none; }
+
+  /* HEADER */
+  .header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 4.2mm;
+    padding-bottom: 2.3mm;
+    border-bottom: 0.6pt solid var(--border);
+  }
+  .header > div:first-child { flex-shrink: 0; }
+  .name {
+    font-family: var(--serif);
+    font-size: 26pt;
+    font-weight: 500;
+    letter-spacing: -0.2pt;
+    color: var(--near-black);
+    line-height: 1;
+    display: flex;
+    align-items: baseline;
+    gap: 3mm;
+    white-space: nowrap;
+  }
+  .alias {
+    font-size: 12.5pt;
+    font-weight: 400;
+    color: var(--stone);
+  }
+  .contact {
+    text-align: right;
+    font-size: 9pt;
+    color: var(--stone);
+    line-height: 1.5;
+  }
+  .contact .role {
+    color: var(--brand);
+    font-size: 10.5pt;
+    font-weight: 500;
+  }
+  .contact .sep { color: var(--border); margin: 0 0.4em; }
+  .contact a { color: var(--dark-warm); }
+  .contact .loc { color: var(--olive); font-weight: 500; }
+
+  /* METRICS */
+  .metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 5mm;
+    margin-bottom: 3mm;
+  }
+  .metric {
+    padding: 1mm 0 1.2mm;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.7mm;
+    min-width: 0;
+    break-inside: avoid;
+  }
+  .metric-value {
+    font-family: var(--serif);
+    font-size: 13pt;
+    font-weight: 500;
+    color: var(--brand);
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .metric-value .unit {
+    font-size: 10.5pt;
+    margin-left: 0.5mm;
+    font-weight: 500;
+    color: var(--brand);
+  }
+  .metric-label {
+    font-size: 9pt;
+    color: var(--olive);
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .metrics--stack .metric {
+    gap: 0.5mm;
+    padding-bottom: 2mm;
+    border-bottom: 0.3pt dotted var(--border);
+  }
+
+  /* SECTION TITLE */
+  .section-title {
+    font-family: var(--serif);
+    font-size: 13pt;
+    font-weight: 500;
+    color: var(--near-black);
+    border-bottom: 0.5pt solid var(--border);
+    padding: 0 0 1mm 0;
+    margin: 5.8mm 0 2mm 0;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 2.5mm;
+  }
+  .section-title .sub {
+    font-family: var(--sans);
+    font-weight: 400;
+    font-size: 9pt;
+    color: var(--stone);
+    letter-spacing: 0.2pt;
+  }
+  section:first-of-type .section-title { margin-top: 0; }
+  .page-break > .section-title { margin-top: 0; }
+
+  /* SUMMARY */
+  .summary { font-size: 9.4pt; line-height: 1.42; color: var(--near-black); }
+  .summary .hl { color: var(--brand); }
+
+  /* TIMELINE */
+  .timeline { display: flex; gap: 7mm; margin-bottom: 2.5mm; }
+  .tl-step { flex: 1; padding: 0.8mm 0; break-inside: avoid; }
+  .tl-top {
+    display: flex; align-items: baseline; gap: 2mm;
+    margin-bottom: 0.6mm;
+  }
+  .tl-year {
+    font-family: var(--serif);
+    font-size: 11pt; font-weight: 500;
+    color: var(--brand); line-height: 1;
+  }
+  .tl-head {
+    font-size: 11pt; font-weight: 500;
+    color: var(--near-black);
+  }
+  .tl-body { font-size: 9pt; color: var(--olive); line-height: 1.45; }
+
+  /* PROJECTS */
+  .project {
+    padding: 2.6mm 0;
+    break-inside: avoid;
+  }
+  .project:first-of-type {
+    padding-top: 1.6mm;
+  }
+  .proj-head {
+    display: block; margin-bottom: 0.9mm;
+  }
+  .proj-name {
+    font-family: var(--serif);
+    font-size: 11pt; font-weight: 500; color: var(--near-black);
+  }
+  .proj-kind { font-size: 11pt; color: var(--olive); margin-left: 1.5mm; }
+  .proj-role {
+    font-size: 9pt; color: var(--brand); font-weight: 500;
+    float: right; background: #EEF2F7;
+    padding: 0.4mm 1.6mm; border-radius: 2pt; letter-spacing: 0.3pt;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .proj-lines { display: table; width: 100%; }
+  .proj-row { display: table-row; }
+  .proj-label {
+    display: table-cell; width: 16mm;
+    font-size: 9pt; color: var(--brand);
+    font-weight: 500; letter-spacing: 0.4pt;
+    text-transform: uppercase;
+    padding: 0.4mm 0 0.4mm 0; vertical-align: top;
+  }
+  .proj-text {
+    display: table-cell; font-size: 9.2pt;
+    color: var(--near-black); line-height: 1.45;
+    padding: 0 0 0.4mm 1mm;
+  }
+  .proj-text .hl { color: var(--brand); }
+
+  /* PAGE 2 FORCE BREAK */
+  .page-break { break-before: page; }
+
+  /* OPEN SOURCE */
+  .os-intro {
+    font-size: 9.4pt; line-height: 1.45;
+    color: var(--near-black);
+    margin: 1.6mm 0 2.4mm 0;
+    break-inside: avoid;
+  }
+  .os-intro .hl { color: var(--brand); }
+  .os-intro .strong { color: var(--near-black); font-weight: 500; }
+
+  .os-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 9mm; row-gap: 1.2mm;
+  }
+  .os-item {
+    display: flex; align-items: baseline;
+    gap: 2.5mm; padding: 1.2mm 0;
+    border-bottom: 0.3pt dotted var(--border);
+    break-inside: avoid;
+  }
+  .os-item:last-child,
+  .os-item:nth-last-child(2):nth-child(odd) { border-bottom: none; }
+  .os-name {
+    font-family: var(--serif);
+    font-size: 10.5pt; font-weight: 500;
+    flex-shrink: 0; min-width: 18mm;
+  }
+  .os-name a { color: var(--brand); }
+  .os-desc { font-size: 9pt; color: var(--olive); line-height: 1.4; flex: 1; }
+  .os-star {
+    font-size: 9pt; color: var(--dark-warm);
+    font-weight: 500; white-space: nowrap;
+    flex-shrink: 0; min-width: 10mm; text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+  .os-star.big { color: var(--brand); font-size: 9.2pt; }
+
+  .os-highlight {
+    margin-top: 2.5mm;
+    padding: 1.8mm 3mm;
+    background: var(--ivory);
+    border-radius: 2pt;
+    font-size: 9pt; line-height: 1.45;
+    color: var(--near-black);
+    break-inside: avoid;
+  }
+  .os-highlight .hl { color: var(--brand); }
+  .os-highlight .tag {
+    display: inline-block;
+    background: transparent; color: var(--brand);
+    font-size: 9pt; font-weight: 500;
+    padding: 0; border-radius: 0;
+    margin-right: 1.5mm; letter-spacing: 0.6pt;
+    text-transform: uppercase;
+    transform: none;
+  }
+
+  /* CONVICTIONS */
+  .convictions {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3mm;
+    margin-top: 1.4mm;
+  }
+  .conv-card { padding: 0 2mm 0 0; break-inside: avoid; }
+  .conv-head {
+    font-family: var(--serif);
+    font-size: 10pt; font-weight: 500;
+    color: var(--near-black); margin-bottom: 1mm;
+    display: flex; align-items: baseline; gap: 2mm;
+  }
+  .conv-head .year {
+    color: var(--brand); font-weight: 500;
+    font-size: 9pt;
+    font-variant-numeric: tabular-nums;
+  }
+  .conv-body {
+    font-size: 9pt; color: var(--olive);
+    line-height: 1.45;
+  }
+  .conv-body .hl { color: var(--brand); }
+
+  /* IMPACT */
+  .handle-strip {
+    padding: 0; margin: 1.4mm 0 2mm 0;
+    display: flex; align-items: baseline; gap: 3.5mm;
+    break-inside: avoid;
+  }
+  .handle-strip .handle {
+    font-family: var(--serif);
+    font-size: 10pt; font-weight: 500; color: var(--brand);
+    flex-shrink: 0;
+  }
+  .handle-strip .follower { font-size: 9pt; color: var(--stone); flex-shrink: 0; font-variant-numeric: tabular-nums; }
+  .handle-strip .desc { font-size: 9pt; color: var(--olive); line-height: 1.45; flex: 1; }
+
+  .impact-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 6mm; }
+  .inf-block-title {
+    margin-top: 2.5mm;
+    font-family: var(--serif);
+    font-size: 10pt; font-weight: 500;
+    color: var(--near-black);
+    margin-bottom: 1.5mm; padding-bottom: 0.5mm;
+    border-bottom: 0.3pt dotted var(--border);
+    display: flex; align-items: baseline; gap: 2mm;
+  }
+  .inf-block-title .small {
+    font-family: var(--sans);
+    font-size: 9pt; color: var(--stone);
+    font-weight: 400;
+  }
+  .art-row {
+    padding: 1.8mm 0;
+    border-bottom: 0.3pt dotted var(--border-soft);
+  }
+  .talk-row {
+    display: flex; justify-content: space-between;
+    align-items: flex-start;
+    gap: 2mm; padding: 1.8mm 0;
+    border-bottom: 0.3pt dotted var(--border-soft);
+  }
+  .art-row:last-of-type, .talk-row:last-of-type { border-bottom: none; }
+  .art-header {
+    display: flex; align-items: baseline;
+    justify-content: space-between;
+    gap: 2mm;
+  }
+  .art-title, .talk-title {
+    font-size: 9.2pt; color: var(--near-black);
+    font-weight: 500; line-height: 1.4;
+    flex: 1 1 auto; min-width: 0;
+  }
+  .art-stats, .talk-venue {
+    font-size: 9pt; color: var(--stone);
+    line-height: 1.4; margin-top: 0.6mm;
+    white-space: nowrap;
+  }
+  .art-stats .em-brand { color: var(--brand); }
+  .art-date, .talk-date {
+    font-size: 9pt; color: var(--stone);
+    font-variant-numeric: tabular-nums;
+    font-weight: 400;
+    white-space: nowrap;
+  }
+
+  /* SKILLS */
+  .skill-row {
+    display: flex; gap: 3mm; padding: 1.8mm 0;
+    border-bottom: 0.3pt dotted var(--border);
+    align-items: baseline;
+  }
+  .skill-row:last-of-type { border-bottom: none; }
+  .skill-label {
+    font-size: 9pt; font-weight: 500;
+    color: var(--brand); letter-spacing: 0.5pt;
+    text-transform: uppercase;
+    width: 32mm; flex-shrink: 0;
+    line-height: 1.35;
+  }
+  .skill-body { font-size: 9.2pt; color: var(--near-black); line-height: 1.45; flex: 1; }
+  .skill-body .em-brand { color: var(--brand); }
+
+  .no-break { break-inside: avoid; }
+
+  /* EDUCATION */
+  .edu-row {
+    display: flex; justify-content: space-between;
+    align-items: baseline; padding: 1.8mm 0;
+  }
+  .edu-row .school {
+    font-family: var(--serif);
+    font-weight: 500; font-size: 11pt;
+  }
+  .edu-row .major { color: var(--olive); font-size: 9.4pt; }
+  .edu-row .date { color: var(--stone); font-variant-numeric: tabular-nums; font-size: 9pt; }
+
+  /* TABLE (kami-table) */
+  table, .kami-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9pt;
+    margin: 6pt 0;
+    break-inside: avoid;
+  }
+  table th, .kami-table th {
+    text-align: left;
+    font-weight: 500;
+    color: var(--dark-warm);
+    padding: 5pt 6pt;
+    border-bottom: 0.6pt solid var(--border);
+    background: transparent;
+  }
+  table td, .kami-table td {
+    padding: 4pt 6pt;
+    border-bottom: 0.25pt solid var(--border);
+    vertical-align: top;
+  }
+  table.compact th, .kami-table.compact th { padding: 3pt 4pt; font-size: 8pt; }
+  table.compact td, .kami-table.compact td { padding: 2.5pt 4pt; font-size: 8pt; line-height: 1.4; }
+  table.financial td:not(:first-child), .kami-table.financial td:not(:first-child) {
+    text-align: right; font-variant-numeric: tabular-nums;
+  }
+  table.financial th:not(:first-child), .kami-table.financial th:not(:first-child) { text-align: right; }
+  table.striped tbody tr:nth-child(even) td, .kami-table.striped tbody tr:nth-child(even) td {
+    background: var(--ivory);
+  }
+  table .total td, .kami-table .total td {
+    font-weight: 500; border-top: 0.6pt solid var(--border); border-bottom: none; color: var(--near-black);
+  }
+  /* Outer columns sit on the text edge, so a table lines up with the heading above it.
+     Striped rows keep their inset: the ivory fill needs room around the text. */
+  table:not(.striped) th:first-child, table:not(.striped) td:first-child { padding-left: 0; }
+  table:not(.striped) th:last-child, table:not(.striped) td:last-child { padding-right: 0; }
+
+  /* DENSE VARIANT: add class="resume--dense" to <body> when 5+ projects overflow */
+  body.resume--dense { font-size: 9pt; }
+  body.resume--dense .proj-text { line-height: 1.4; }
+  body.resume--dense .project { padding: 1.6mm 0; }
+  body.resume--dense .section-title { margin-top: 4.2mm; margin-bottom: 1.5mm; }
+</style>
+</head>
+<body>
+
+<!-- ═══════════ PAGE 1 ═══════════ -->
+
+<div class="header">
+  <div>
+    <div class="name serif">Mughilan Muthupari</div>
+  </div>
+  <div class="contact">
+    <span class="role">Machine Learning Engineer · Data Scientist</span>
+    <br>
+    <a href="https://www.github.com/MughilM">github.com/MughilM</a>
+    <span class="sep">·</span>
+    <a href="https://www.linkedin.com/in/mughil-pari/">linkedin.com/in/mughil-pari</a>
+    <span class="sep">·</span>
+    <a href="mailto:mughilan.muthupari@gmail.com">mughilan.muthupari@gmail.com</a>
+    <span class="sep">·</span>
+    240-779-6852
+    <span class="sep">·</span>
+    <span class="loc">New York, NY</span>
+  </div>
+</div>
+
+<div class="metrics">
+  <div class="metric"><span class="metric-value serif">7+<span class="unit">yrs</span></span><span class="metric-label">in ML and MLOps</span></div>
+  <div class="metric"><span class="metric-value serif">10–20%</span><span class="metric-label">teen prevalence cut</span></div>
+  <div class="metric"><span class="metric-value serif">70%</span><span class="metric-label">NER labor cost cut</span></div>
+  <div class="metric"><span class="metric-value serif">~15%</span><span class="metric-label">over null accuracy</span></div>
+</div>
+
+<section>
+  <div class="section-title">Summary</div>
+  <div class="summary">
+    Machine Learning Engineer at Meta and data scientist with <span class="hl">7+ years</span> in ML and MLOps across fintech, biotech, climate, and teen safety. Experienced in A/B testing against real users, training models to detect violating content, and text-based classifiers, alongside NLP and image recognition. 4+ years of MLOps on AWS and Google Cloud Platform. Next step: senior data scientist.
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Experience<span class="sub">May 2019 – Present · Meta since Apr 2024</span></div>
+
+  <div class="timeline">
+    <div class="tl-step">
+      <div class="tl-top"><div class="tl-year serif">2019</div><div class="tl-head">Fintech ML</div></div>
+      <div class="tl-body">Joined FINRA after two internships to build NLP and CNN risk models.</div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-top"><div class="tl-year serif">2022</div><div class="tl-head">Science domains</div></div>
+      <div class="tl-body">Moved to Battelle, applying computer vision and GNNs to biological data.</div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-top"><div class="tl-year serif">2024</div><div class="tl-head">Platform scale</div></div>
+      <div class="tl-body">Joined Meta's youth ranking team to cut violating content seen by teens.</div>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="proj-head">
+      <span class="proj-name serif">Teen Safety, Central Youth Ranking</span>
+      <span class="proj-kind">· Meta</span>
+      <span class="proj-role">ML Engineer</span>
+    </div>
+    <div class="proj-lines">
+      <div class="proj-row">
+        <div class="proj-label">Role</div>
+        <div class="proj-text">ML Engineer on Meta's Central Youth Ranking (CYR) team, under Risk, in New York since Apr 2024. The team covers Facebook, Instagram, and Threads.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Actions</div>
+        <div class="proj-text">Shipped many teen enforcements on Facebook that remove violating and non-recommendable posts and comments (bullying, sexual, and violent content) from teen viewers. Ran extensive A/B tests against real users and trained models to detect violating content.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Impact</div>
+        <div class="proj-text">Own launches cut teen prevalence by <span class="hl">10–20%</span> in both new and existing prevalence definitions, removing thousands of violating posts and comments; team efforts total 70–80%.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="proj-head">
+      <span class="proj-name serif">Biological Imaging &amp; Bioplume Modeling</span>
+      <span class="proj-kind">· Battelle</span>
+      <span class="proj-role">Data Scientist II</span>
+    </div>
+    <div class="proj-lines">
+      <div class="proj-row">
+        <div class="proj-label">Role</div>
+        <div class="proj-text">Data Scientist II at Battelle (Columbus, OH), Mar 2022 – Apr 2024, and Model Lead on an analysis of employee data for workplace shocks.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Actions</div>
+        <div class="proj-text">Designed a CV model to examine biological pathways in corn from large images. Benchmarked SOTA CV models (CNN, ViT) with MLFlow. Modeled evolving bioplumes via anomaly detection with GNNs (PyG) and MLPs.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Impact</div>
+        <div class="proj-text">The bioplume models detect <span class="hl">changes in smoke concentration</span>; the CV work produced an MLFlow-tracked comparison of state-of-the-art vision models for corn pathway analysis.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="proj-head">
+      <span class="proj-name serif">Risk Advert ML System</span>
+      <span class="proj-kind">· FINRA</span>
+      <span class="proj-role">Team Lead</span>
+    </div>
+    <div class="proj-lines">
+      <div class="proj-row">
+        <div class="proj-label">Role</div>
+        <div class="proj-text">Machine Learning Engineer/Developer at FINRA (Rockville, MD), May 2019 – Mar 2022; team lead for explainability of risk predictions.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Actions</div>
+        <div class="proj-text">Developed and maintained a risk advert ML system on EC2 and Sagemaker using CNNs and transformers (BERT, LongFormer). Integrated Apache Spark pipelines with S3 storage. Built abstractive summarization of long PDFs with BERT from Huggingface and Amazon Textract.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Impact</div>
+        <div class="proj-text">Model training data became versioned through the S3 pipeline, and visualized <span class="hl">LIME and SHAP</span> explanations of risk predictions were presented to business stakeholders.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="proj-head">
+      <span class="proj-name serif">Weak-Supervision NER Labeling</span>
+      <span class="proj-kind">· Moody's Investors Service</span>
+      <span class="proj-role">Intern</span>
+    </div>
+    <div class="proj-lines">
+      <div class="proj-row">
+        <div class="proj-label">Role</div>
+        <div class="proj-text">Summer intern in New York, Jun – Aug 2020, on a weak supervision named-entity recognition (NER) labeling task.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Actions</div>
+        <div class="proj-text">Devised heuristic labeling functions in Snorkel to reduce the burden on human labelers. Generated refined annotation labels to optimize the weak supervision labels.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Impact</div>
+        <div class="proj-text">Reduced labor costs by <span class="hl">70%</span>.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════ PAGE 2 ═══════════ -->
+
+<section class="page-break">
+  <div class="section-title">Research &amp; Projects<span class="sub">2016 – 2022 · Columbia, Maryland, internships</span></div>
+
+  <div class="os-intro">
+    <span class="hl">Research and early work across NLP, climate, and finance.</span> Graduate research at Columbia, a Gemstone Honors thesis at Maryland, and internships at FINRA and NASA.
+  </div>
+
+  <div class="os-grid">
+    <div class="os-item">
+      <span class="os-name serif"><a href="https://github.com/MughilM/RW-Eng-v3-src">Thematic Fit</a></span>
+      <span class="os-desc">TensorFlow · role embeddings</span>
+      <span class="os-star big">Columbia</span>
+    </div>
+    <div class="os-item">
+      <span class="os-name serif"><a href="https://github.com/MughilM/AcaDS/tree/main/INAF6506/Final%20project">Wildfire</a></span>
+      <span class="os-desc">Logistic model · US wildfires</span>
+      <span class="os-star big">Columbia</span>
+    </div>
+    <div class="os-item">
+      <span class="os-name serif"><a href="https://doi.org/10.13016/wgrz-tatt">Climate VR</a></span>
+      <span class="os-desc">Unreal Engine · climate VR</span>
+      <span class="os-star">UMD</span>
+    </div>
+    <div class="os-item">
+      <span class="os-name serif">ADAPT</span>
+      <span class="os-desc">Python · temperature cycles</span>
+      <span class="os-star">NASA ’17</span>
+    </div>
+    <div class="os-item">
+      <span class="os-name serif">Disclosures</span>
+      <span class="os-desc">CNN, LSTM · document NLP</span>
+      <span class="os-star">FINRA ’18</span>
+    </div>
+    <div class="os-item">
+      <span class="os-name serif">BATS Trading</span>
+      <span class="os-desc">Java · trading time series</span>
+      <span class="os-star">FINRA ’16</span>
+    </div>
+  </div>
+
+  <div class="os-highlight">
+    <span class="tag">Award</span>The Climate VR thesis, built by a team of multi-disciplinary students, received the <span class="hl">James M. Wallace Outstanding Gemstone Thesis Award</span>. It is available in the Digital Repository at the University of Maryland (DRUM).
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Judgment &amp; Conviction</div>
+  <div class="convictions">
+    <div class="conv-card">
+      <div class="conv-head"><span class="year">2020</span>Research past the degree</div>
+      <div class="conv-body">
+        Kept the thematic fit research going after graduation; it was published at <span class="hl">EMNLP Blackbox</span>.
+      </div>
+    </div>
+    <div class="conv-card">
+      <div class="conv-head"><span class="year">2020</span>Labels as code</div>
+      <div class="conv-body">
+        Cut the burden on human NER labelers with Snorkel labeling functions; labor costs fell <span class="hl">70%</span>.
+      </div>
+    </div>
+    <div class="conv-card">
+      <div class="conv-head"><span class="year">2019</span>Explain the model</div>
+      <div class="conv-body">
+        As FINRA team lead, presented <span class="hl">explainability</span> results for risk predictions to stakeholders.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Public Impact</div>
+
+  <div class="handle-strip">
+    <span class="handle serif">GitHub · <a href="https://www.github.com/MughilM">@MughilM</a></span>
+    <span class="desc">Code for published research and graduate coursework, including RW-Eng-v3-src and AcaDS.</span>
+  </div>
+
+  <div class="impact-grid">
+    <div>
+      <div class="inf-block-title">Publications<span class="small">peer-reviewed and thesis</span></div>
+      <div class="art-row">
+        <div class="art-header">
+          <a class="art-title" href="https://arxiv.org/abs/2208.04749">Where's the Learning in Representation Learning for Compositional Semantics and the Case of Thematic Fit</a>
+          <span class="art-date">2022</span>
+        </div>
+        <div class="art-stats"><span class="em-brand">EMNLP Blackbox</span> · arXiv 2208.04749</div>
+      </div>
+      <div class="art-row">
+        <div class="art-header">
+          <a class="art-title" href="https://doi.org/10.13016/wgrz-tatt">An Immersive Experience: Visualizing Large-scale Climate Data using Virtual Reality and Infrared Hand-tracking Technology</a>
+        </div>
+        <div class="art-stats">University of Maryland · <span class="em-brand">Wallace Thesis Award</span></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="inf-block-title">Certifications<span class="small">credentials</span></div>
+      <div class="talk-row">
+        <div>
+          <div class="talk-title"><a href="https://www.udemy.com/certificate/UC-YU03S7VX/">Python for Financial Analysis and Algorithmic Trading</a></div>
+          <div class="talk-venue">Udemy · credential</div>
+        </div>
+        <div class="talk-date">Nov 2017</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Core Skills</div>
+  <div class="skill-row">
+    <div class="skill-label">ML Frameworks</div>
+    <div class="skill-body"><span class="em-brand">PyTorch</span> (incl. PyTorch Lightning), TensorFlow 2.x, numpy, pandas, scikit-learn, Jupyter</div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-label">Specializations</div>
+    <div class="skill-body"><span class="em-brand">NLP and LLMs</span>, image segmentation (UNet), reinforcement learning, interpretability</div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-label">MLOps</div>
+    <div class="skill-body"><span class="em-brand">4+ years</span>: MLFlow, Weights and Biases, Sagemaker, Spark, Jenkins, GitHub Actions</div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-label">Cloud</div>
+    <div class="skill-body"><span class="em-brand">AWS</span> (EC2, S3, Sagemaker, Textract) and Google Cloud Platform</div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-label">Languages</div>
+    <div class="skill-body"><span class="em-brand">Python</span>, R, SQL, Java; full SDLC, agile, Jira</div>
+  </div>
+</section>
+
+<section class="no-break">
+  <div class="section-title">Education</div>
+  <div class="edu-row">
+    <div>
+      <span class="school serif">Columbia University</span>
+      <span class="major"> · M.S. Data Science · New York, NY</span>
+    </div>
+    <div class="date">Sep 2019 – Dec 2020</div>
+  </div>
+  <div class="edu-row">
+    <div>
+      <span class="school serif">University of Maryland</span>
+      <span class="major"> · B.S. Computer Science &amp; Statistics · Gemstone Honors · College Park, MD</span>
+    </div>
+    <div class="date">Aug 2015 – Dec 2018</div>
+  </div>
+</section>
+
+</body>
+</html>

@@ -9,41 +9,47 @@ basics:
   phone: "(240) 779-6852"
   website: "www.linkedin.com/in/mughil-pari/"
   summary: >
-    **This page still in progress. However, you can download a full PDF version of the resume using the 
-    button below.** 
     Mughilan (Mughil) is from Boyds, Maryland, USA.
     He has a M.S. in Data Science from Columbia University, and a B.S. Double Major in Computer
     Science and Statistics from University of Maryland - College Park.
     He is currently working as an ML Engineer at Meta.
     Before that, he has worked for the Battelle Memorial Institute as a Data Scientist and at
-    FINRA as a Staff Developer. 
-    His industry experience revolves around machine learning and building deep learning models.
-    Domains and types of networks include transformer models for document classification, and 
-    image recognition on biological images.
+    FINRA as a Staff Developer.
+    His industry experience revolves around machine learning, extensive A/B testing against real users,
+    training models to detect violating content, and applying text-based classifiers to various domains.
   location:
-    address: "50 Christopher Columbus Dr"
-    postalCode: "07302"
+    address: "70 Christopher Columbus Dr"
     city: "Jersey City"
     countryCode: "USA"
     region: "New Jersey"
+    postalCode: "07302"
   profiles:
     - network: "LinkedIn"
       username: "Mughil Pari"
       url: "www.linkedin.com/in/mughil-pari/"
 work:
-  - company: "Meta - Social Impact Ecosystems (SIE)"
+  - company: "Meta - Central Youth Ranking (CYR)"
     position: "ML Engineer"
     website: "https://www.meta.com"
     startDate: "2024-04-22"
     endDate: ""
     summary: >
-      The Social Impact Ecosystems (SIE) group at Meta is part of the larger Central Social Impact (CSI) umbrella.
-      The central group focuses on decreasing prevalence on a number of social and sensitive issues, most notably
-      teen safety, along with elections, health, and misinformation. This group focuses on the entire family 
-      of apps - Facebook, Instagram, and Threads.
+      The Central Youth Ranking team at Meta is part of the larger Central Youth umbrella, under Risk.
+      The team focuses on decreasing content view prevalence on various sensitive topics pertaining to teen
+      safety (bullying, terrorism, scams, sexual, etc.). The team does this work across the family of apps
+      Facebook, Instagram, and Threads. Over the past few years, we have taken huge strides in reducing
+      prevalence for teens, especially on Instagram and Facebook, with the release of new teen accounts
+      and increased parental controls.
+
+      So far, Mughil has shipped many enforcements on teens on Facebook, which has resulted in the removal
+      of violating and non-recommendable posts and comments from teen viewers. These include content with
+      bullying, sexual, and violent connotations. Individual efforts total 10-20% in both new and existing
+      prevalence definitions, while team efforts total 70-80%.
     highlights:
-      - "Part of the SIE Ranking and Recommendations Team, which primarily focuses on developing ranking algorithms
-        in order to reduce exposure of violating content to teens."
+      - "Part of the Central Youth Ranking, which focuses on reducing prevalence for teens on Facebook and Instagram"
+      - "Shipped many teen enforcements on Facebook"
+      - "Removed thousands of violating and non-recommendable posts and comments with bullying, sexual, and violent connotations"
+      - "Individual efforts total 10-20% in both new and existing prevalence definitions, while team efforts total 70-80%"
   - company: "Battelle Memorial Institute"
     position: "Data Scientist II"
     website: "https://www.battelle.org"
@@ -51,13 +57,13 @@ work:
     endDate: "2024-04-19"
     summary: >
       Battelle Memorial Institute (BMI) is a science and technology non-profit that performs a lot of contractual
-        work for the government. Mughil was a contractor for Battelle for 6 months until late September, and is currently
-        a full-time employee at Battelle.
+        work for the government. Mughil was a contractor for Battelle for 6 months until late September, and then transitioned
+        to a full-time employee at Battelle for the remainder of his time.
     highlights:
-      - "Developing an image recognition model, along with interpretability processes to examine 
+      - "Developed an image recognition model, along with interpretability processes to examine
           spectral k-mer correlation maps to extract biological pathways in rice and corn"
       - "Modeled evolving bioplumes using graph neural networks and general multi-layer perceptron (MLP) networks"
-      - "Researched using clustering and recurrent neural networks to detect patterns in 
+      - "Researched using clustering and recurrent neural networks to detect patterns in
           human-generated random digits for potential use in an authentication system"
   - company: "FINRA"
     position: "Developer"
@@ -69,9 +75,9 @@ work:
         the brokerages in the United States. Mughil was a contractor for FINRA for approximately two and a half years
         until October 2021, and then transitioned to full-time after that.
     highlights:
-      - "Worked with explainability techniques for risk predictions such as Lime and Shap. 
+      - "Worked with explainability techniques for risk predictions such as Lime and Shap.
           Communicated to stakeholders about analysis results as Team Lead"
-      - "Developed and maintained an advert ML classification system that used CNNs as the main model. 
+      - "Developed and maintained an advert ML classification system that used CNNs as the main model.
           Other various transformer models such as BERT and Longformer were also researched and tested."
       - "Prototyped data pipelines and storage in S3 using Apache Spark (PySpark)"
       - "Prototyped abstractive data summarization using the BERT LLM from Huggingface"
@@ -84,7 +90,7 @@ work:
     summary: >
       A summer internship at Moody's Investors Service.
     highlights:
-      - "Developed an NLP NER pipeline that implements a combination of weak supervision and active learning 
+      - "Developed an NLP NER pipeline that implements a combination of weak supervision and active learning
           to support a large-scale human labeling effort. Labor costs were reduced by about 70%."
       - "Heuristic labeling functions were written Snorkel, and human labels were gathered using an annotation tool."
   - company: "NASA Center for Climate Simulations"
@@ -132,15 +138,15 @@ publications:
     releaseDate: "2022-10-23"
     website: "https://arxiv.org/abs/2208.04749"
     summary: >
-      A series of thematic fit NLP deep learning experiments to examine where in a neural network does 
-        the actual learning take place. Is it in the word embeddings? In the body of the network? 
+      A series of thematic fit NLP deep learning experiments to examine where in a neural network does
+        the actual learning take place. Is it in the word embeddings? In the body of the network?
         Or maybe we even the output layer?
   - name: "An Immersive Experience: Visualizing Large-Scale Climate Data using Virtual Reality and Infrared Hand-Tracking Technology"
     publisher: "UMD Gemstone"
     releaseDate: "2019"
     website: "https://drum.lib.umd.edu/items/b974e1e9-f599-4146-988f-516ef00597d4"
     summary: >
-      A novel way to visualize large climate datasets using virtual reality and infrared sensors, as current 
+      A novel way to visualize large climate datasets using virtual reality and infrared sensors, as current
         visualization technology is too outdated and unintuitive to make swift climate decisions and analyses.
 skills:
   - name: "AI/ML"
