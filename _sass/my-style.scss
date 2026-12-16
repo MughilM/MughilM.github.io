@@ -171,3 +171,32 @@ applause-button {
 //   border: 1px solid var(--border-color);
 //   transition: border-color 500ms ease;
 // }
+
+// Link underlines in dark mode. The theme draws them in the accent colour at 50%
+// opacity (--accent-color-faded), which nearly vanishes on the dark background:
+// 1.44:1 contrast for the site purple against #273032. In dark mode only, draw them
+// at full strength in a lighter shade of the accent (70% accent + 30% white;
+// rgb(103,77,195) -> #9582d5, about 4.1:1), and on hover colour the link text too.
+// Pages with their own accent_color get a lighter shade of that colour.
+// Browsers without color-mix() fall back to the plain accent at full strength.
+@mixin dark-mode-links() {
+  --link-accent: var(--accent-color);
+  @supports (color: color-mix(in srgb, red 50%, white)) {
+    --link-accent: color-mix(in srgb, var(--accent-color) 70%, white);
+  }
+  .content a:not(.btn):not(.no-hover) {
+    text-decoration-color: var(--link-accent);
+    border-color: var(--link-accent);
+    &:hover {
+      color: var(--link-accent);
+      text-decoration-color: var(--link-accent);
+      border-color: var(--link-accent);
+    }
+  }
+}
+@media screen {
+  body.dark-mode { @include dark-mode-links(); }   // dark mode chosen with the toggle
+}
+@media screen and (prefers-color-scheme: dark) {
+  body:not(.light-mode) { @include dark-mode-links(); }   // dark system setting, not switched to light
+}
